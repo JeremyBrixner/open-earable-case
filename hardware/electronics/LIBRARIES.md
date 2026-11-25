@@ -44,8 +44,17 @@ bei diesem Vergleich normalisiert. Die Projektdateien selbst wurden nicht verän
 | --- | --- | --- |
 | nPM1300: `2026-06-17_09-33-19.kicad_sym`, `QFN32_5X5_NOR` | Ultra-Librarian-Paket `ul_NPM1300-QEAA-R7` | Pin-Signaturen und alle 33 Padgeometrien stimmen überein. |
 | TPS61023: `2026-06-08_09-30-11.kicad_sym`, `DRL0006A` | Ultra-Librarian-Paket `ul_TPS61023DRLR` | Pin-Signaturen und alle 6 Padgeometrien stimmen überein. |
-| BMI270: `2026-06-18_08-59-48.kicad_sym`, `BMI270_BOS` | Downloadarchiv `BMI270.zip` | Pin-Signaturen und alle 14 Padgeometrien stimmen überein. Das Archiv enthält keinen Lizenz-/Herkunftsnachweis. |
-| Raytac MDBT53: `New_Library.kicad_sym`, `MDBT53` | Vorhandenes Raytac-Paket „MDBT53 & MDBT53-P & MDBT53-U Footprint & Design Guide (241021)“; Projektbeschreibung nennt Raytac-Datenblatt | Die genaue Konvertierungs-/Erstellungskette der KiCad-Dateien und eine ausdrückliche Weitergabeerlaubnis sind nicht belegt. |
+| BMI270: `2026-06-18_08-59-48.kicad_sym`, `BMI270_BOS` | Downloadarchiv `BMI270.zip`; Downloadmetadaten verweisen auf DigiKey. Die frühere Zuordnung als direkter Bosch-Download ist damit nicht belegt. | Pin-Signaturen und alle 14 Padgeometrien stimmen überein. Das Archiv enthält keinen Lizenznachweis für die Weitergabe. |
+| Raytac MDBT53: `New_Library.kicad_sym`, `MDBT53` | Laut ausdrücklicher Nutzerbestätigung vom 25.11.2026 Symbol und Footprint selbst in KiCad anhand der Pinbelegung und Maße des Raytac-Datenblatts erstellt, keine fertige Bibliothek importiert | Als eigener Projektbeitrag unter Root-MIT eingeordnet, auf Grundlage dieser Nutzerbestätigung. Das fremde Datenblatt und die Raytac-Originalbibliothek werden dadurch nicht unter MIT gestellt. |
+
+Der Vergleich mit der vorhandenen Herstellerdatei `MDBT53_230719.lbr` ergab
+übereinstimmende Nummern, Positionen und Größen aller 65 Pads sowie Namen,
+Nummern und Positionen aller 65 Symbolpins. Er belegt die geometrische und
+elektrische Übereinstimmung, nicht den Erstellungsweg oder die Person des
+Urhebers. Die frühere Schlussfolgerung eines nachgewiesenen Imports war zu
+bestimmt. Die Herkunftseinordnung oben beruht auf der anschließend ausdrücklich
+bestätigten Eigenerstellung. Vorhandene technische Beschreibungen werden
+nicht als zusätzliche Freigabe fremder Texte, Logos oder Originaldateien verstanden.
 
 Ultra Librarian erlaubt in
 [Abschnitt 2 der bereitgestellten Nutzungsbedingungen](https://cad.ultralibrarian.com/orcad/Home/Part?partUuid=8ac98a0b-2296-11eb-9033-0a34d6323d74)
@@ -56,18 +65,31 @@ Die enthaltenen Dateien sind Projektabhängigkeiten dieses konkreten Cases,
 keine separat unter MIT angebotene Herstellerbibliothek. Bestehende Rechte
 und Hinweise bleiben erhalten.
 
-**Offen vor öffentlicher Freigabe:** Bei BMI270 und Raytac den tatsächlichen
-Download-/Erstellungsweg mit geeigneten Weitergabebedingungen belegen oder
-nachweislich geeignete Ersatzmodelle einsetzen. Ein öffentlich erreichbarer
-Herstellerdownload allein ist kein Beleg einer MIT-Lizenz. Eine bloße
-Entfernung der separaten `.pretty`-Ordner würde die eingebetteten Kopien im
-Schaltplan/PCB nicht entfernen. Ohne entsprechenden Nachweis wird hier keine
-vollständige Freigabe behauptet.
+### Projektumfang nach dem OE2-Vorbild
+
+Die zum Nachbau benötigten Symbole und Footprints bleiben Bestandteil dieses
+Platinenprojekts. Es wird keine eigenständige allgemeine Komponentenbibliothek
+angeboten. Als strukturelles Vorbild dient das
+[offizielle OE2-Main-PCB-Paket](https://open-earable.teco.edu/assets/blob/OpenEarable-PCB-main-2.0.zip):
+Das am 25.11.2026 geprüfte Paket enthält ein `.epro`-Projekt mit 146 Symbolen
+und 41 Footprints. Eine separate Lizenzdatei oder komponentenbezogene
+Rechteaufstellung wurde darin nicht gefunden. Daraus lässt sich keine
+Weitergabeerlaubnis für die hier verwendeten Downloads ableiten.
+
+**Verbleibende Rechtefrage:** Für das BMI270-Modell ist die öffentliche
+Weitergabe nicht abschließend belegt. Das Modell bleibt als gekennzeichnete
+Projektabhängigkeit enthalten und wird nicht unter MIT neu lizenziert. Die
+[aktuelle DigiKey-Modellvereinbarung](https://www.digikey.com/en/models/9974486)
+nennt die Nutzung für interne Geschäftszwecke; eine ausdrückliche Erlaubnis
+zur öffentlichen Weitergabe konnte nicht festgestellt werden. Die zum
+ursprünglichen Download gehörenden Bedingungen bleiben zu klären. Die
+Orientierung an OE2 ersetzt diese Klärung nicht und ist kein Nachweis einer
+vollständigen Rechtefreigabe.
 
 Zusätzlicher Hinweis für die Klärung: Ultra Librarian bietet ein
 [BMI270-Modell](https://cad.ultralibrarian.com/orcad/Home/Part?partUuid=3819b1a2-c3d2-11ec-9033-0a34d6323d74)
-an. Das ist eine mögliche Bezugsquelle, aber allein kein Beweis, dass das
-vorhandene Archiv genau unter diesen Bedingungen bezogen wurde.
+an. Dieses Angebot belegt nicht automatisch die Bedingungen des vorhandenen
+Downloadarchivs.
 
 Standard-KiCad-Bibliotheken werden separat installiert. Für sie gilt die
 [KiCad-Bibliothekslizenz mit Entwurfsausnahme](https://www.kicad.org/libraries/license/),

@@ -36,11 +36,23 @@ zugeordnet werden. Die dortigen Bedingungen erlauben die Einbindung rechtmäßig
 bezogener Modelle in eigene Entwürfe auch für Open-Source-Zwecke. Das ist keine
 MIT-Neulizenzierung der Modelle und keine allgemeine Bibliotheksfreigabe.
 
-BMI270 konnte dem vorhandenen Downloadarchiv zugeordnet werden; darin fehlt
-ein Lizenznachweis. Das vorhandene Raytac-Designpaket enthält ebenfalls keine
-aufgefundene ausdrückliche Weitergabeerlaubnis. Diese beiden Punkte bleiben
-vor öffentlicher Freigabe zu klären oder durch geeignete Ersatzmodelle zu lösen.
-Auch die eingebetteten Kopien im Schaltplan und PCB beachten.
+Die projektbezogenen Symbole und Footprints bleiben nach dem strukturellen
+Vorbild des offiziellen OE2-Hardwarepakets im Platinenprojekt enthalten.
+Dies ist keine pauschale Lizenzfreigabe fremder Modelle.
+
+BMI270 konnte dem vorhandenen Downloadarchiv zugeordnet werden; dessen
+Downloadmetadaten verweisen auf DigiKey, nicht auf einen belegten direkten
+Bosch-Download. Ein Nachweis der öffentlichen Weitergaberechte fehlt weiterhin.
+Das Modell bleibt als gekennzeichnete Drittkomponente enthalten, ohne
+MIT-Neulizenzierung. Vor öffentlicher Freigabe bleibt diese Rechtefrage zu
+klären; das OE2-Vorbild ist dafür kein Erlaubnisnachweis.
+
+Für Raytac bestätigte der Nutzer am 25.11.2026 ausdrücklich die eigene Zeichnung
+von Symbol und Footprint in KiCad auf Grundlage des Datenblatts, ohne Import
+einer fertigen Bibliothek. Die eigenen Modellbeiträge sind auf dieser Grundlage
+der Root-MIT-Lizenz zugeordnet. Die Übereinstimmung mit der vorhandenen
+Herstellerbibliothek beweist keinen Import. Herstellerdatenblatt und fremde
+Originaldateien erhalten dadurch keine neue Lizenz.
 
 Details: [Bibliothekshinweise](../hardware/electronics/LIBRARIES.md).
 Allgemeine Lizenzzuordnung: [LICENSES.md](../LICENSES.md).
