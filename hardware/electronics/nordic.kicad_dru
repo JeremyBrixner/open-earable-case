@@ -1,0 +1,67 @@
+(version 1)
+
+# Fine-pitch rules for the routed control and test-point nets.  The 0.10 mm
+# values are needed only where the nRF module's alternating 0.4 mm-pitch pads
+# leave no room for the project's general 0.20 mm rule.
+(rule "Fine-pitch control-net clearance"
+    (condition "A.NetName == 'SCL_Signal' || A.NetName == 'SDA_Signal' || A.NetName == 'CC1' || A.NetName == 'CC2' || A.NetName == 'D+_in' || A.NetName == 'D-_in' || A.NetName == 'SCK' || A.NetName == 'MOSI' || A.NetName == 'MISO' || A.NetName == 'CS' || A.NetName == 'SWDIO' || A.NetName == 'SWCLK' || A.NetName == 'nRESET' || A.NetName == 'GPIO1' || A.NetName == 'GPIO2' || A.NetName == 'Net-(U3-GPIO0)' || A.NetName == 'NTC' || A.NetName == 'Net-(MDBT1-DCCD)' || A.NetName == 'Net-(MDBT1-DECD)' || A.NetName == 'Net-(MDBT1-DCC)' || A.NetName == 'Net-(MDBT1-DECR)' || A.NetName == 'Net-(5V_OE_L1-CC)' || A.NetName == 'Net-(5V_OE_R1-CC)'")
+    (constraint clearance (min 0.10mm)))
+
+(rule "Fine-pitch control-net tracks"
+    (condition "A.NetName == 'SCL_Signal' || A.NetName == 'SDA_Signal' || A.NetName == 'CC1' || A.NetName == 'CC2' || A.NetName == 'D+_in' || A.NetName == 'D-_in' || A.NetName == 'SCK' || A.NetName == 'MOSI' || A.NetName == 'MISO' || A.NetName == 'CS' || A.NetName == 'SWDIO' || A.NetName == 'SWCLK' || A.NetName == 'nRESET' || A.NetName == 'GPIO1' || A.NetName == 'GPIO2' || A.NetName == 'Net-(U3-GPIO0)' || A.NetName == 'NTC' || A.NetName == 'Net-(MDBT1-DCCD)' || A.NetName == 'Net-(MDBT1-DECD)' || A.NetName == 'Net-(MDBT1-DCC)' || A.NetName == 'Net-(MDBT1-DECR)' || A.NetName == 'Net-(5V_OE_L1-CC)' || A.NetName == 'Net-(5V_OE_R1-CC)' || A.NetName == 'Net-(U3-VDDIO)' || A.NetName == 'Net-(MDBT1-P0.23)' || A.NetName == 'Net-(MDBT1-P0.24)' || A.NetName == 'Net-(U3-VSET2)'")
+    (constraint track_width (min 0.10mm))
+    (constraint via_diameter (min 0.40mm))
+    (constraint hole_size (min 0.20mm)))
+
+# These five local pairs were intentionally routed at the board manufacturer's
+# 0.15 mm capability.  All other Default-class nets retain 0.20 mm clearance.
+(rule "VSYS constrained reroute pairs"
+    (condition "((A.NetName == 'VSYS' && (B.NetName == '3.3V' || B.NetName == '' || B.NetName == 'unconnected-(5V_OE_L1-D+-PadA6)')) || (B.NetName == 'VSYS' && (A.NetName == '3.3V' || A.NetName == '' || A.NetName == 'unconnected-(5V_OE_L1-D+-PadA6)')))")
+    (constraint clearance (min 0.15mm)))
+
+(rule "Dense local clearance pairs"
+    (condition "((A.NetName == 'VSYS' && B.NetName == 'VBUS_in') || (A.NetName == 'VBUS_in' && B.NetName == 'VSYS') || (A.NetName == 'VSYS' && B.NetName == 'unconnected-(U3-SW1-Pad3)') || (A.NetName == 'unconnected-(U3-SW1-Pad3)' && B.NetName == 'VSYS') || (A.NetName == 'Net-(MDBT1-DCCD)' && B.NetName == 'Net-(MDBT1-DECD)') || (A.NetName == 'Net-(MDBT1-DECD)' && B.NetName == 'Net-(MDBT1-DCCD)') || (A.NetName == 'INT1' && B.NetName == '3.3V') || (A.NetName == '3.3V' && B.NetName == 'INT1') || (A.NetName == 'VSYS' && B.NetName == 'Net-(U2-EN)') || (A.NetName == 'Net-(U2-EN)' && B.NetName == 'VSYS') || (A.NetName == 'VSYS' && B.NetName == 'GND') || (A.NetName == 'GND' && B.NetName == 'VSYS') || (A.NetName == 'Net-(U2-FB)' && B.NetName == 'Net-(U2-EN)') || (A.NetName == 'Net-(U2-EN)' && B.NetName == 'Net-(U2-FB)'))")
+    (constraint clearance (min 0.15mm)))
+
+(rule "Local sensor and LED clearance"
+    (condition "A.NetName == 'Net-(D1-RA)' || A.NetName == 'Net-(D1-BA)' || A.NetName == 'Net-(D1-GA)' || A.NetName == 'Net-(D1-RK)' || A.NetName == 'Net-(D1-BK)' || A.NetName == 'Net-(D1-GK)' || A.NetName == 'Net-(Hall_OUT1-Pad1)' || A.NetName == 'Hall_OUT' || A.NetName == 'Net-(U4-CSB)' || A.NetName == 'Net-(U4-SDO)' || A.NetName == 'INT1' || A.NetName == 'INT2' || A.NetName == 'Net-(U1-CSB)' || A.NetName == 'Net-(U1-SDO)' || A.NetName == 'Net-(MDBT1-P1.06)' || A.NetName == 'Net-(MDBT1-P1.04)'")
+    (constraint clearance (min 0.10mm)))
+
+(rule "Local sensor and LED routing"
+    (condition "A.NetName == 'Net-(D1-RA)' || A.NetName == 'Net-(D1-BA)' || A.NetName == 'Net-(D1-GA)' || A.NetName == 'Net-(D1-RK)' || A.NetName == 'Net-(D1-BK)' || A.NetName == 'Net-(D1-GK)' || A.NetName == 'Net-(Hall_OUT1-Pad1)' || A.NetName == 'Hall_OUT' || A.NetName == 'Net-(U4-CSB)' || A.NetName == 'Net-(U4-SDO)' || A.NetName == 'INT1' || A.NetName == 'INT2' || A.NetName == 'Net-(U1-CSB)' || A.NetName == 'Net-(U1-SDO)' || A.NetName == 'Net-(MDBT1-P1.06)' || A.NetName == 'Net-(MDBT1-P1.04)'")
+    (constraint track_width (min 0.10mm))
+    (constraint via_diameter (min 0.40mm))
+    (constraint hole_size (min 0.20mm)))
+
+(rule "UART I2S and RGB clearance"
+    (condition "A.NetName == 'UART_TX' || A.NetName == 'UART_RX' || A.NetName == 'DIN' || A.NetName == 'MCLK' || A.NetName == 'WS' || A.NetName == 'BCLK' || A.NetName == 'DOUT' || A.NetName == 'RGB_R' || A.NetName == 'RGB_G' || A.NetName == 'RGB_B'")
+    (constraint clearance (min 0.10mm)))
+
+(rule "UART I2S and RGB routing"
+    (condition "A.NetName == 'UART_TX' || A.NetName == 'UART_RX' || A.NetName == 'DIN' || A.NetName == 'MCLK' || A.NetName == 'WS' || A.NetName == 'BCLK' || A.NetName == 'DOUT' || A.NetName == 'RGB_R' || A.NetName == 'RGB_G' || A.NetName == 'RGB_B'")
+    (constraint track_width (min 0.10mm))
+    (constraint via_diameter (min 0.40mm))
+    (constraint hole_size (min 0.20mm)))
+
+(rule "GPIO and crystal test-pad clearance"
+    (condition "A.NetName == 'P0.02' || A.NetName == 'P0.03' || A.NetName == 'P0.04' || A.NetName == 'P0.05' || A.NetName == 'P0.06' || A.NetName == 'P0.07' || A.NetName == 'P0.08' || A.NetName == 'P0.09' || A.NetName == 'P0.25' || A.NetName == 'P0.26' || A.NetName == 'P0.27' || A.NetName == 'P0.28' || A.NetName == 'P1.02' || A.NetName == 'P1.03' || A.NetName == 'XL1' || A.NetName == 'XL2'")
+    (constraint clearance (min 0.10mm)))
+
+(rule "GPIO and crystal test-pad routing"
+    (condition "A.NetName == 'P0.02' || A.NetName == 'P0.03' || A.NetName == 'P0.04' || A.NetName == 'P0.05' || A.NetName == 'P0.06' || A.NetName == 'P0.07' || A.NetName == 'P0.08' || A.NetName == 'P0.09' || A.NetName == 'P0.25' || A.NetName == 'P0.26' || A.NetName == 'P0.27' || A.NetName == 'P0.28' || A.NetName == 'P1.02' || A.NetName == 'P1.03' || A.NetName == 'XL1' || A.NetName == 'XL2'")
+    (constraint track_width (min 0.10mm))
+    (constraint via_diameter (min 0.40mm))
+    (constraint hole_size (min 0.20mm)))
+
+# The outer-layer GND islands are stitched to the uninterrupted In1.Cu plane
+# with 0.40/0.20 mm through-vias.  Only these dense GND clearances use the
+# board manufacturer's existing 0.15 mm capability.
+(rule "GND stitching clearance"
+    (condition "A.NetName == 'GND' || B.NetName == 'GND'")
+    (constraint clearance (min 0.15mm)))
+
+(rule "GND stitching geometry"
+    (condition "A.NetName == 'GND'")
+    (constraint track_width (min 0.10mm))
+    (constraint via_diameter (min 0.40mm))
+    (constraint hole_size (min 0.20mm)))

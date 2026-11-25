@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "New_Library") (type "KiCad") (uri "${KIPRJMOD}/New_Library.kicad_sym") (options "") (descr "Existing Raytac symbol"))
+  (lib (name "2026-06-08_09-30-11") (type "KiCad") (uri "${KIPRJMOD}/2026-06-08_09-30-11.kicad_sym") (options "") (descr "TPS61023 recovered from schematic cache"))
+  (lib (name "2026-06-17_09-33-19") (type "KiCad") (uri "${KIPRJMOD}/2026-06-17_09-33-19.kicad_sym") (options "") (descr "nPM1300 recovered from schematic cache"))
+  (lib (name "2026-06-18_08-59-48") (type "KiCad") (uri "${KIPRJMOD}/2026-06-18_08-59-48.kicad_sym") (options "") (descr "BMI270 recovered from schematic cache"))
+)

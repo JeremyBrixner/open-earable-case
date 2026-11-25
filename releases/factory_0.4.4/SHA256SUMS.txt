@@ -1,0 +1,2 @@
+5cc64131722f7ffed4fdaf448c4cb3c9659d1dc3cf73b3d03d66cdb4bdcaa679  case_app_mcuboot_0.4.4.hex
+4428b12319171ac7e69a7a5eac66d6f3ddbd4bf6e5ec4128eb214031fde5986d  case_network_hci_ipc.hex

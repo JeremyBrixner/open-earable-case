@@ -1,0 +1,259 @@
+{
+  "source_photo": "pcb-connectors.jpg",
+  "photo_sha256": "4af2ced13522d176b1ec33ff4e4641e037d977cf87919c4068cdc31c93b442e4",
+  "layout": "hardware/electronics/nordic.kicad_pcb",
+  "pads": [
+    {
+      "id": 1,
+      "label": "VBUS – USB-Eingang",
+      "reference": "VBUS1/1",
+      "net": "VBUS_in",
+      "cad_mm": [
+        108.8,
+        135.5
+      ],
+      "photo_px": [
+        1192.62,
+        1477.71
+      ]
+    },
+    {
+      "id": 2,
+      "label": "GND – USB",
+      "reference": "GND1/1",
+      "net": "GND",
+      "cad_mm": [
+        106.5,
+        135.5
+      ],
+      "photo_px": [
+        1188.55,
+        1371.01
+      ]
+    },
+    {
+      "id": 3,
+      "label": "D+",
+      "reference": "D+1/1",
+      "net": "D+_in",
+      "cad_mm": [
+        106.6,
+        132.9
+      ],
+      "photo_px": [
+        1311.27,
+        1375.73
+      ]
+    },
+    {
+      "id": 4,
+      "label": "D−",
+      "reference": "D-1/1",
+      "net": "D-_in",
+      "cad_mm": [
+        108.9,
+        132.9
+      ],
+      "photo_px": [
+        1310.89,
+        1481.34
+      ]
+    },
+    {
+      "id": 5,
+      "label": "CC1",
+      "reference": "CC1/1",
+      "net": "CC1",
+      "cad_mm": [
+        111.22,
+        132.93
+      ],
+      "photo_px": [
+        1309.15,
+        1587.93
+      ]
+    },
+    {
+      "id": 6,
+      "label": "CC2",
+      "reference": "CC2/1",
+      "net": "CC2",
+      "cad_mm": [
+        113.5,
+        132.9
+      ],
+      "photo_px": [
+        1310.61,
+        1693.23
+      ]
+    },
+    {
+      "id": 7,
+      "label": "BAT+",
+      "reference": "VBAT1/1",
+      "net": "BAT+",
+      "cad_mm": [
+        118.3,
+        124.8
+      ],
+      "photo_px": [
+        1685.81,
+        1914.52
+      ]
+    },
+    {
+      "id": 8,
+      "label": "BAT− / GND",
+      "reference": "VBATM1/1",
+      "net": "GND",
+      "cad_mm": [
+        118.3,
+        121.4
+      ],
+      "photo_px": [
+        1848.41,
+        1905.46
+      ]
+    },
+    {
+      "id": 9,
+      "label": "NTC – R24/1",
+      "reference": "R24/1",
+      "net": "NTC",
+      "cad_mm": [
+        116.688,
+        129.8
+      ],
+      "photo_px": [
+        1455.73,
+        1843.08
+      ]
+    },
+    {
+      "id": 10,
+      "label": "GND – R24/2",
+      "reference": "R24/2",
+      "net": "GND",
+      "cad_mm": [
+        118.513,
+        129.8
+      ],
+      "photo_px": [
+        1457.56,
+        1927.21
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Hall: 3,3 V",
+      "reference": "Hall_3V1/1",
+      "net": "3.3V",
+      "cad_mm": [
+        102.3,
+        102.95
+      ],
+      "photo_px": [
+        2698.06,
+        1177.83
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Hall: GND",
+      "reference": "Hall_GND1/1",
+      "net": "GND",
+      "cad_mm": [
+        102.3,
+        105.2
+      ],
+      "photo_px": [
+        2594.47,
+        1177.96
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Hall: OUT",
+      "reference": "Hall_OUT1/1",
+      "net": "Net-(Hall_OUT1-Pad1)",
+      "cad_mm": [
+        102.3,
+        107.6
+      ],
+      "photo_px": [
+        2483.12,
+        1178.6
+      ]
+    },
+    {
+      "id": 14,
+      "label": "SWDIO",
+      "reference": "SWDIO1/1",
+      "net": "SWDIO",
+      "cad_mm": [
+        115.8,
+        116.8
+      ],
+      "photo_px": [
+        2055.82,
+        1802.76
+      ]
+    },
+    {
+      "id": 15,
+      "label": "SWCLK",
+      "reference": "SWCLK1/1",
+      "net": "SWCLK",
+      "cad_mm": [
+        118.2,
+        116.8
+      ],
+      "photo_px": [
+        2054.81,
+        1912.05
+      ]
+    },
+    {
+      "id": 16,
+      "label": "nRESET (optional)",
+      "reference": "RESET1/1",
+      "net": "nRESET",
+      "cad_mm": [
+        113.4,
+        116.8
+      ],
+      "photo_px": [
+        2058,
+        1697
+      ]
+    },
+    {
+      "id": 17,
+      "label": "VTref: 3,3 V",
+      "reference": "3V1/1",
+      "net": "3.3V",
+      "cad_mm": [
+        113.4,
+        135.5
+      ],
+      "photo_px": [
+        1189.87,
+        1689.5
+      ]
+    },
+    {
+      "id": 18,
+      "label": "GND – J-Link",
+      "reference": "GND2/1",
+      "net": "GND",
+      "cad_mm": [
+        115.7,
+        135.5
+      ],
+      "photo_px": [
+        1189,
+        1805
+      ]
+    }
+  ]
+}

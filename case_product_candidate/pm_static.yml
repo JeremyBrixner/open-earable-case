@@ -1,0 +1,34 @@
+# Stable internal-flash A/B layout for nRF5340 application core (1 MiB).
+# 64 KiB MCUboot + two equal 480 KiB image slots. No external flash required.
+mcuboot:
+  address: 0x00000
+  region: flash_primary
+  size: 0x10000
+mcuboot_pad:
+  address: 0x10000
+  region: flash_primary
+  size: 0x200
+app:
+  address: 0x10200
+  region: flash_primary
+  size: 0x77e00
+mcuboot_primary:
+  address: 0x10000
+  orig_span: &primary_span
+  - mcuboot_pad
+  - app
+  region: flash_primary
+  size: 0x78000
+  span: *primary_span
+mcuboot_primary_app:
+  address: 0x10200
+  orig_span: &primary_app_span
+  - app
+  region: flash_primary
+  size: 0x77e00
+  span: *primary_app_span
+mcuboot_secondary:
+  address: 0x88000
+  region: flash_primary
+  size: 0x78000
+

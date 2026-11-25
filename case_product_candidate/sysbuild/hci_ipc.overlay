@@ -1,0 +1,2 @@
+/* Do not drive the module board's inherited UART pins on the custom PCB. */
+&uart0 { status = "disabled"; };

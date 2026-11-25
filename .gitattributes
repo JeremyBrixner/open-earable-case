@@ -1,0 +1,13 @@
+# Preserve original raw measurements and manufacturer/fabrication files.
+*.csv -text
+*.bin binary
+*.pdf binary
+*.zip binary
+*.step -text -whitespace
+*.stp -text -whitespace
+*.stl binary
+*.3mf binary
+bluetooth-bridge/**/firmware-images/*.hex binary
+bluetooth-bridge/**/firmware-images/*.elf binary
+bluetooth-bridge/**/tests/*.log -text -diff
+bluetooth-bridge/licenses/* -text -whitespace
