@@ -1,0 +1,70 @@
+{
+  "revision": 2,
+  "packaged_on": "2026-12-07",
+  "units_on_import": "mm",
+  "source_archive_sha256": "1992a032abc38c33b66fa63bfb997ed1bed3bc35ede829a6522de066b08391b4",
+  "printed_parts": [
+    {
+      "file": "Gehaeusekoerper_v2.stl",
+      "role": "Gehäusekörper",
+      "sha256": "143bf3b9a8ad74cafb6228c77ccbc3557ad0dcea46476cb9ef663cf11dea0af0",
+      "triangles": 30912,
+      "source_archive": "quellen/Part Studio 1-54.zip",
+      "source_entries": [
+        "Part Studio 1 - Body.stl",
+        "Part Studio 1 - Part 15.stl",
+        "Part Studio 1 - Part 16.stl",
+        "Part Studio 1 - Part 17.stl",
+        "Part Studio 1 - Part 18.stl",
+        "Part Studio 1 - Part 19.stl",
+        "Part Studio 1 - Part 20.stl",
+        "Part Studio 1 - Part 21.stl",
+        "Part Studio 1 - Part 22.stl",
+        "Part Studio 1 - Part 23.stl",
+        "Part Studio 1 - Part 24.stl",
+        "Part Studio 1 - Part 25.stl",
+        "Part Studio 1 - Part 27.stl"
+      ],
+      "operation": "Unveränderte Dreiecksdatensätze bei unveränderten Koordinaten zusammengefasst; keine boolesche Vereinigung."
+    },
+    {
+      "file": "Deckel_v2.stl",
+      "role": "Deckel",
+      "sha256": "cb078063c44d70ec4fa6002bf2142f33548db330f7f13b96b78fa9e07f0e3274",
+      "triangles": 30460,
+      "source_archive": "quellen/Part Studio 1-54.zip",
+      "source_entries": [
+        "Part Studio 1 - Top.stl",
+        "Part Studio 1 - Hinge Left.stl",
+        "Part Studio 1 - Hinge Right.stl"
+      ],
+      "operation": "Unveränderte Dreiecksdatensätze bei unveränderten Koordinaten zusammengefasst; keine boolesche Vereinigung."
+    },
+    {
+      "file": "Hauptinlay_v2.stl",
+      "role": "Hauptinlay",
+      "sha256": "9c990376179d894ed294ebec9455572f99e8f07e6395aa373c182f2fe668fc77",
+      "triangles": 44156,
+      "source_file": "Part Studio 1 - Part 1 17.stl",
+      "operation": "Bytegleich übernommen, nur Dateiname geändert."
+    },
+    {
+      "file": "Deckelinlay_v2.stl",
+      "role": "Deckelinlay",
+      "sha256": "332a9cd317d1c0c31ef02be5f62b94b06be9ca88a6e6756d5f85e6ae96989cf2",
+      "triangles": 20582,
+      "source_file": "Part Studio 1 - magnet-4.stl",
+      "operation": "Bytegleich übernommen, nur Dateiname geändert."
+    }
+  ],
+  "excluded_source_entry": {
+    "entry": "Part Studio 1 - magnet.stl",
+    "reason": "Für die aktuelle Deckelinlay-Datei durch den separat gelieferten Export magnet-4 ersetzt."
+  },
+  "notes": [
+    "Die bisherigen Gehäusedateien und die Downloadoriginale bleiben unverändert.",
+    "Keine Skalierung, Verschiebung, Rotation oder Reparatur der Quelldaten.",
+    "Gehäusekörper und Deckel enthalten mehrere Teilvolumen. Slicer-Vorschau vor dem Druck prüfen.",
+    "Keine neue STEP-Datei oder V2-Druckkonfiguration mitgeliefert."
+  ]
+}

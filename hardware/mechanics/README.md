@@ -1,5 +1,15 @@
 # Case-Mechanik
 
+## Gehäuserevisionen
+
+Die bisherigen STL-/STEP-Exporte und das bisherige Druckprojekt bleiben als
+vorherige Ausführung erhalten. Die neue Revision mit Filament-Scharnierachse
+und zusätzlichem Magnetverschluss liegt getrennt unter
+[Gehäuse v2](<Gehäuse v2/README.md>).
+Dort sind vier passend benannte STL-Dateien, ihre Quellen und die Änderungen
+der Montage dokumentiert. Die alten STEP-Dateien und Druckeinstellungen
+sind nicht automatisch der Revision v2 zugeordnet.
+
 Alle vom Nutzer gelieferten Teile sind nach seiner Klarstellung vom
 30.10.2026 zum Drucken vorgesehen. Die frühere Annahme von vier Druckteilen
 wird nicht weiterverwendet. Einzelne Originalnamen sind noch funktional
