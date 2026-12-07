@@ -1,6 +1,6 @@
 # Veröffentlichungsstand
 
-Stand: 25.11.2026. Aktuelle Case-Firmware: **0.5.13, Eaton-NTC**.
+Firmwarestand: 07.12.2026. Aktuelle Case-Firmware: **0.5.14, Eaton-NTC**.
 
 Dieses Repository ist ein auf den Nachbau ausgerichteter Entwicklungsstand.
 Es enthält Case-Firmware, angepasste App, Gerätebibliothek, Elektronik- und
@@ -8,7 +8,9 @@ Gehäusedateien, aktuelle Build-/Montageanleitungen und ausführbare Softwaretes
 
 ## Enthalten
 
-- Case-Firmware 0.5.13 mit Tests, CSV-Logger-Quellen und signiertem USB-Image.
+- Case-Firmware 0.5.14 mit Tests, CSV-Logger-Quellen und signiertem USB-Image.
+  Die drei Akkustandsfarben beim Öffnen wurden vom Nutzer am Case bestätigt.
+  Das 0.5.13-Image bleibt als Referenz für frühere Messungen erhalten.
 - Erstflashpaket 0.4.4 für MCUboot/Application-/Network-Core als getrennte Basis.
   Nach Erstprogrammierung anhand der Anleitung auf den aktuellen Stand aktualisieren.
 - OpenWearables-App mit lokaler OpenEarable-Gerätebibliothek.

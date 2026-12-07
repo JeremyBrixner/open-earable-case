@@ -6,6 +6,7 @@
 
 #include "status_led.h"
 #include "usb_led_policy.h"
+#include "battery_led_policy.h"
 
 #define NPM1300_ADDR 0x6b
 #define LED_BASE 0x0a00
@@ -22,9 +23,10 @@ static const struct device *led_device;
 static enum case_status_led current_state;
 static int64_t state_started_ms;
 static struct case_usb_led_event usb_event;
+static struct case_battery_led_event battery_event;
 K_MUTEX_DEFINE(led_lock);
-static void usb_led_tick(struct k_work *work);
-K_WORK_DELAYABLE_DEFINE(usb_led_work, usb_led_tick);
+static void status_led_tick(struct k_work *work);
+K_WORK_DELAYABLE_DEFINE(status_led_work, status_led_tick);
 
 static int led_write(const struct device *i2c, uint16_t reg, uint8_t value)
 {
@@ -79,8 +81,19 @@ static int update_locked(const struct device *i2c,
 		break;
 	}
 	bool green;
-	if (case_usb_led_overlay(&usb_event, state == CASE_LED_FAULT,
-	                         uptime_ms, &green)) wanted = green ? GREEN : 0;
+	bool usb_overlay = case_usb_led_overlay(&usb_event,
+		state == CASE_LED_FAULT, uptime_ms, &green);
+	bool battery_lit;
+	enum case_battery_led_level battery_level;
+	bool battery_overlay = case_battery_led_overlay(&battery_event,
+		state == CASE_LED_FAULT, usb_overlay, uptime_ms,
+		&battery_lit, &battery_level);
+	if (usb_overlay) wanted = green ? GREEN : 0;
+	else if (battery_overlay) {
+		wanted = !battery_lit ? 0 :
+			battery_level == CASE_BATTERY_LED_LOW ? RED :
+			battery_level == CASE_BATTERY_LED_MID ? RED | GREEN : GREEN;
+	}
 	for (unsigned int channel = 0; channel < 3; ++channel) {
 		uint8_t bit = 1U << channel;
 		if (!!(applied_mask & bit) == !!(wanted & bit)) continue;
@@ -111,17 +124,31 @@ void case_status_led_usb(bool present, int64_t uptime_ms)
     case_usb_led_observe(&usb_event, present, uptime_ms);
     bool active = usb_event.active;
     k_mutex_unlock(&led_lock);
-    if (active) (void)k_work_reschedule(&usb_led_work, K_MSEC(25));
+    if (active) (void)k_work_reschedule(&status_led_work, K_MSEC(25));
 }
 
-static void usb_led_tick(struct k_work *work)
+void case_status_led_lid(int hall_level, bool soc_valid,
+			 uint16_t soc_deci_percent, int64_t uptime_ms)
+{
+	k_mutex_lock(&led_lock, K_FOREVER);
+	case_battery_led_observe(&battery_event, hall_level, soc_valid,
+				 soc_deci_percent, uptime_ms);
+	bool active = battery_event.pending || battery_event.active;
+	k_mutex_unlock(&led_lock);
+	if (active) (void)k_work_reschedule(&status_led_work, K_MSEC(25));
+}
+
+static void status_led_tick(struct k_work *work)
 {
     (void)work;
     k_mutex_lock(&led_lock, K_FOREVER);
     /* Display-only work: no charger/Boost controls, no supervisor delays. */
     int rc = update_locked(led_device, current_state, k_uptime_get());
-    if (rc) usb_event.active = false;
-    bool active = usb_event.active;
+    if (rc) {
+        usb_event.active = false;
+        case_battery_led_cancel(&battery_event);
+    }
+    bool active = usb_event.active || battery_event.pending || battery_event.active;
     k_mutex_unlock(&led_lock);
-    if (active) (void)k_work_reschedule(&usb_led_work, K_MSEC(25));
+    if (active) (void)k_work_reschedule(&status_led_work, K_MSEC(25));
 }

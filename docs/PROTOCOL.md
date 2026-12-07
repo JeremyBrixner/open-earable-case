@@ -15,6 +15,12 @@
   Die USB-Eingangsgrenze wird nur bei bestätigter CC-Freigabe von den bisherigen
   500 mA auf maximal 1 A erhöht. Details: FIRMWARE_0513.md.
 - ECO: BLE nur bei offenem Deckel. ALWAYS: BLE auch bei geschlossenem Deckel.
+- Seit 0.5.14: eine kurze Akkustandsanzeige nach bestätigter
+  Deckelöffnung. Bis einschließlich 20 % rot, über 20 % bis einschließlich
+  80 % gelb, über 80 % grün. Grundlage ist der geschätzte Case-Ladezustand.
+  Fehleranzeigen bleiben vorrangig; eine laufende USB-Anschlussanzeige wird
+  zuerst beendet. Bei unbekanntem Ladezustand wird keine Farbe angenommen.
+  Das ist eine Anzeigeergänzung, keine Änderung der Lade-/Schutzgrenzen.
 - Sensormodus (`SENSOR MODE ON/OFF`, ab 0.4.3): reine Messwertfreigabe, keine
   Freigabe manueller Ladebefehle; Produkt-Ladeautomatik bleibt aktiv.
   Ende bei geschlossenem Deckel, ungültigem Hall, Debugstart oder Neustart.

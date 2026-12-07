@@ -1,5 +1,19 @@
 # Bereitgestellter Softwarestand
 
+## Case-Firmware 0.5.14, Eaton-NTC
+
+- Einmalige Akkustandsanzeige nach bestätigter Deckelöffnung: rot bis 20 %,
+  gelb über 20 % bis 80 %, grün über 80 %. Eine halbe Sekunde Leuchtdauer
+  mit kurzen dunklen Abständen zur bestehenden Zustandsanzeige.
+- Anzeige verwendet ausschließlich einen gültigen geschätzten Ladezustand.
+  Fehlende Werte werden nicht als niedriger, mittlerer oder hoher Stand geraten.
+- Fehler haben Vorrang. Die bestehende USB-Anschlussanzeige bleibt erhalten.
+- Lade-, Boost-, Temperatur-, Spannungs- und Ship-Entscheidungen unverändert.
+- Rote, gelbe und grüne Anzeige am eigenen Case vom Nutzer bestätigt.
+- Signiertes USB-Update mit Prüfsumme bereitgestellt. Details, Prüfungen und
+  verbleibende Hardware-Prüfschritte: [FIRMWARE_0514.md](docs/FIRMWARE_0514.md).
+  Das veröffentlichte 0.5.13-Image bleibt unverändert als Messreferenz erhalten.
+
 ## Case-Firmware 0.5.13, Eaton-NTC
 
 - Automatische Case-Ladung bis maximal 400 mA mit temperaturabhängiger Regelung.

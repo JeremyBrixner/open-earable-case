@@ -1786,6 +1786,12 @@ int main(void)
 			power_valid, power.vbus_present, boost_on);
 		if (!led_available) led_available = case_status_led_init(i2c) == 0;
 		case_status_led_usb(case_eco_usb_present(), k_uptime_get());
+		/* Ignore unconfirmed Hall candidates; an actually invalid sensor
+		 * cancels the indication and cannot manufacture an opening edge. */
+		if (hall_level < 0 || hall_stable >= 3)
+			case_status_led_lid(hall_level,
+				fuel_gauge.initialized && fuel_gauge.valid,
+				fuel_gauge.soc_deci_percent, k_uptime_get());
 		if (led_available && case_status_led_update(i2c, led_state, k_uptime_get())) {
 			led_available = false;
 			printk("status LED write failed; retry next cycle\n");

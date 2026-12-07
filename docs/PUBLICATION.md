@@ -6,7 +6,7 @@ Ergänzung vom 07.12.2026: BMI270-Bezug und Modellbedingungen aktualisiert.
 
 ## Nachbau-Snapshot statt Forschungsarchiv
 
-Der bereitgestellte Stand umfasst aktuelle Firmware 0.5.13, Erstflash-Basis,
+Der bereitgestellte Stand umfasst aktuelle Firmware 0.5.14, Erstflash-Basis,
 App, Gerätebibliothek, Elektronik, Mechanik und aktuelle Anleitungen.
 Ausführbare Softwaretests und Sicherheitshinweise bleiben enthalten.
 

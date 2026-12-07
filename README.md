@@ -6,7 +6,7 @@ Dieses Repository enthält die Elektronik- und Gehäusedateien, Firmware, App-An
 
 Das Case ist ein Entwicklungsprototyp. Der Nachbau erfordert Erfahrung mit Elektronik, Löten und der Programmierung von Mikrocontrollern. Die [Sicherheitshinweise](docs/SAFETY.md) sind vor Aufbau und Inbetriebnahme zu beachten.
 
-**Firmwarestand: 0.5.13 (Eaton-NTC). Dokumentation: 25.11.2026.**
+**Firmwarestand: 0.5.14 (Eaton-NTC). Firmwaredokumentation: 07.12.2026.**
 
 ## Benötigte Bauteile
 
@@ -97,7 +97,7 @@ Nach erfolgreicher Erstprogrammierung und Funktionsprüfung können die SWD-Ansc
 
 Nach erfolgreicher Erstprogrammierung kann die Case-Anwendung über USB-C mit `mcumgr` aktualisiert werden. Vor dem Update Logger und App vom Case trennen.
 
-Die Firmware muss zum tatsächlich eingebauten Akku-Temperatursensor passen. Version 0.5.13 ist für den Eaton NRBG104F3950B1F vorgesehen.
+Die Firmware muss zum tatsächlich eingebauten Akku-Temperatursensor passen. Version 0.5.14 ist für den Eaton NRBG104F3950B1F vorgesehen.
 
 Nach dem Update die aktive Firmwareversion prüfen und anschließend Temperaturwerte, Deckelerkennung und Ladefunktion kontrollieren.
 
@@ -130,6 +130,9 @@ Das Öffnen des Deckels kann ein Kopfhörer-Ladefenster starten. Eine Lastprüfu
 | Anzeige | Bedeutung |
 | --- | --- |
 | Zweimal kurz grün | USB-C-Versorgung erkannt |
+| Einmal kurz rot beim Öffnen des Deckels | Geschätzter Case-Akkustand bis einschließlich 20 % |
+| Einmal kurz gelb beim Öffnen des Deckels | Geschätzter Case-Akkustand über 20 % bis einschließlich 80 % |
+| Einmal kurz grün beim Öffnen des Deckels | Geschätzter Case-Akkustand über 80 % |
 | Gelb/Orange, langsam blinkend – etwa 3 s an, 1 s aus | Case-Akku wird geladen |
 | Dauerhaft grün bei angeschlossenem USB | Case-Ladung abgeschlossen |
 | Gelb/Orange blinkend – etwa 1 s an, 1 s aus | Kopfhörerversorgung aus dem Case-Akku eingeschaltet |
@@ -137,6 +140,10 @@ Das Öffnen des Deckels kann ein Kopfhörer-Ladefenster starten. Eine Lastprüfu
 | Aus | Keine der genannten Anzeigen aktiv; allein kein Nachweis für einen leeren Akku oder Ship-Modus |
 
 Fehleranzeigen haben Vorrang. Das zweimalige grüne USB-Signal wird kurz eingeblendet, anschließend erscheint wieder die normale Zustandsanzeige.
+
+Die Akkustandsanzeige dauert 500 ms mit kurzen dunklen Abständen zur normalen
+Anzeige. Sie erscheint einmal je bestätigter Deckelöffnung, sofern ein gültiger
+Schätzwert vorliegt. Eine laufende USB-Anschlussanzeige wird zuerst beendet.
 
 Die LED bestätigt nicht den Ladezustand einzelner Kopfhörer. Auch „Kopfhörerversorgung an“ bedeutet nicht automatisch, dass tatsächlich Ladestrom in einen Kopfhörer fließt.
 
@@ -157,7 +164,7 @@ Weitere Einschränkungen und offene Prüfungen stehen in den [Sicherheitshinweis
 
 | Ordner | Inhalt |
 | --- | --- |
-| `case_product_candidate/` | Firmwarekandidat 0.5.13 (Eaton-NTC), Board-/Flash-Konfiguration, Build-Skript, Tests und CSV-Logger-Quellcode |
+| `case_product_candidate/` | Firmwarekandidat 0.5.14 (Eaton-NTC), Board-/Flash-Konfiguration, Build-Skript, Tests und CSV-Logger-Quellcode |
 | `openwearables_app_reference/` | Angepasste OpenWearables-App |
 | `open_earable_flutter_reference/` | Lokale Gerätebibliothek für die App |
 | `hardware/electronics/` | KiCad-Projekt, Projektbibliotheken und Fertigungsdaten |
@@ -175,7 +182,8 @@ Git-Repositories** und keine automatischen Deployments enthalten.
 
 - [Betriebsmodi und BLE-Schnittstelle](docs/PROTOCOL.md)
 - [Lokale KiCad-Bibliotheken](hardware/electronics/LIBRARIES.md)
-- [Firmware 0.5.13: Änderungen, Prüfungen und Grenzen](docs/FIRMWARE_0513.md)
+- [Firmware 0.5.14: Akkustandsanzeige, Prüfungen und Update-Image](docs/FIRMWARE_0514.md)
+- [Firmwarebasis 0.5.13: Ladefunktionen, Prüfungen und Grenzen](docs/FIRMWARE_0513.md)
 - [CSV-Logger für Ladeversuche](case_product_candidate/tools/CHARGE_LOGGER.md)
 - [Logger für den Acht-Stunden-Funktionstest](case_product_candidate/tools/RUNTIME_LOGGER.md)
 - [Projektstatus und offene Nachbaupunkte](docs/PROJECT_STATUS.md)

@@ -13,6 +13,9 @@ cc -std=c11 -Wall -Wextra -Werror -I"$test_dir/stubs" -I"$test_dir/../src" \
 cc -std=c11 -Wall -Wextra -Werror -I"$test_dir/../src" \
   "$test_dir/test_usb_led_policy.c" -o /tmp/case_usb_led_policy_test
 /tmp/case_usb_led_policy_test
+cc -std=c11 -Wall -Wextra -Werror -I"$test_dir/../src" \
+  "$test_dir/test_battery_led_policy.c" -o /tmp/case_battery_led_policy_test
+/tmp/case_battery_led_policy_test
 cc -std=c11 -Wall -Wextra -Werror -I"$test_dir/stubs" -I"$test_dir/../src" \
   "$test_dir/test_status_led.c" -o /tmp/case_status_led_test
 /tmp/case_status_led_test

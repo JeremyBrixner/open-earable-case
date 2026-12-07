@@ -4,8 +4,10 @@ Dieser Stand ist ein beaufsichtigt zu prüfender Entwicklungskandidat.
 Ein erfolgreicher Build, ein Hosttest oder eine plausible Akkuprozentanzeige
 ersetzt keine Hardware-Sicherheitsprüfung.
 
-Aktueller Eaton-Kandidat 0.5.13: dynamische gemeinsame Ladung und bis 1 A
-CC-geprüfter USB-Eingang, siehe FIRMWARE_0513.md. Die thermische Eignung des
+Aktueller Eaton-Kandidat 0.5.14: Akkustandsanzeige beim Öffnen auf Basis der
+Ladefunktionen von 0.5.13, siehe FIRMWARE_0514.md und FIRMWARE_0513.md.
+Dynamische gemeinsame Ladung und bis 1 A CC-geprüfter USB-Eingang bleiben
+unverändert. Die thermische Eignung des
 realen Aufbaus und das Verhalten bei Quellenwechsel/Spannungseinbruch sind
 weiter am Gerät zu prüfen. Softwaretests allein sind keine Hardwarefreigabe.
 Das Eaton-Image nicht für TDK-NTC verwenden.

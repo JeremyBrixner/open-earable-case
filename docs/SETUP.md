@@ -79,8 +79,10 @@ Platine benötigt dagegen zuerst den SWD-Ablauf.
 
 ## Firmware
 
-Aktueller beaufsichtigter Prüfkandidat: **0.5.13, Eaton-NTC**.
-Änderungen, Softwaretests und Grenzen: [FIRMWARE_0513.md](FIRMWARE_0513.md).
+Aktueller beaufsichtigter Prüfkandidat: **0.5.14, Eaton-NTC**.
+Änderungen, Softwaretests und Nutzerbestätigung der drei Akkustandsfarben:
+[FIRMWARE_0514.md](FIRMWARE_0514.md). Die Ladefunktionen der Basisversion
+sind in [FIRMWARE_0513.md](FIRMWARE_0513.md) beschrieben.
 Frühere Prüfstände und Messauswertungen gehören zum privaten Entwicklungsarchiv.
 Die TDK-Variante 0.5.4+1 ist nicht mit dem Eaton-Image austauschbar: den
 tatsächlich montierten Akku-NTC vor dem Flashen prüfen.
@@ -222,16 +224,16 @@ andere Shell-/Berechtigungsschritte; sie wurden hier nicht erprobt.
 
 ```bash
 "$MCU" --conntype=serial --connstring="dev=$CASE_PORT,baud=115200" image list
-"$MCU" --conntype=serial --connstring="dev=$CASE_PORT,baud=115200" image upload -u releases/case_product_candidate_0.5.13_signed.bin
+"$MCU" --conntype=serial --connstring="dev=$CASE_PORT,baud=115200" image upload -u releases/case_product_candidate_0.5.14_signed.bin
 "$MCU" --conntype=serial --connstring="dev=$CASE_PORT,baud=115200" image list
 ```
 
-Nur fortfahren, wenn Slot 1 tatsächlich 0.5.13 und genau diesen **Image-Hash** meldet:
-`1c7aa9fbe67dcf988482f34f95c653f7d9ad6ff5a5dede7d9ef2e7e9493fd0d5`.
+Nur fortfahren, wenn Slot 1 tatsächlich 0.5.14 und genau diesen **Image-Hash** meldet:
+`1b3217fd1b15b281043214ca360a72f6ffdd2e7153ea8fe9865155e081683b75`.
 Datei-SHA256 und MCUboot-Image-Hash sind unterschiedliche Werte.
 
 ```bash
-"$MCU" --conntype=serial --connstring="dev=$CASE_PORT,baud=115200" image test 1c7aa9fbe67dcf988482f34f95c653f7d9ad6ff5a5dede7d9ef2e7e9493fd0d5
+"$MCU" --conntype=serial --connstring="dev=$CASE_PORT,baud=115200" image test 1b3217fd1b15b281043214ca360a72f6ffdd2e7153ea8fe9865155e081683b75
 "$MCU" --conntype=serial --connstring="dev=$CASE_PORT,baud=115200" image list
 ```
 

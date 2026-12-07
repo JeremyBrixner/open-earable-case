@@ -1,1 +1,2 @@
 381e82f9d4659223403db54735c15b5fdf0ff47ac19e595e42ce44d73b529c43  releases/case_product_candidate_0.5.13_signed.bin
+a685d1e1f9e2141ebbb59fa51984d52c53ffef7dbb1c44cb170e2a0f8b7acb60  releases/case_product_candidate_0.5.14_signed.bin

@@ -42,7 +42,7 @@ int main(void)
     const int times[] = {150, 300, 450, 600, 750};
     const unsigned masks[] = {GREEN, 0, GREEN, 0, GREEN};
     for (unsigned i = 0; i < 5; i++) {
-        clock_ms = times[i]; usb_led_tick(NULL);
+        clock_ms = times[i]; status_led_tick(NULL);
         assert(physical_mask == masks[i]);
     }
     unsigned before = scheduled;
@@ -50,12 +50,12 @@ int main(void)
     assert(scheduled == before);
     case_status_led_usb(false, 900); case_status_led_usb(true, 1000);
     assert(case_status_led_update(&dev, CASE_LED_FAULT, 1000) == 0);
-    clock_ms = 1200; usb_led_tick(NULL);
+    clock_ms = 1200; status_led_tick(NULL);
     assert(physical_mask != GREEN && !usb_event.active);
     case_status_led_usb(false, 1300); case_status_led_usb(true, 1400);
     assert(case_status_led_update(&dev, CASE_LED_CASE_FULL, 1400) == 0);
     fail_write = true;
-    clock_ms = 1550; usb_led_tick(NULL);
+    clock_ms = 1550; status_led_tick(NULL);
     assert(!usb_event.active);
     fail_write = false;
     assert(case_status_led_init(&dev) == 0);
@@ -78,5 +78,50 @@ int main(void)
     assert(physical_mask == (RED | GREEN));
     assert(case_status_led_update(&dev, CASE_LED_FAULT, 6000) == 0);
     assert(physical_mask == RED);
-    puts("PASS: LED register writes, async pulses over FULL, restore, fault and I2C failure");
+    /* Each battery color gets one visible 500-ms pulse, even over steady
+     * green. No changes to the underlying status or its phase origin. */
+    const unsigned soc[] = {200, 201, 800, 801};
+    const unsigned color[] = {RED, RED | GREEN, RED | GREEN, GREEN};
+    for (unsigned i = 0; i < 4; ++i) {
+        int64_t start = 7000 + 1000 * i;
+        case_status_led_lid(0, true, soc[i], start - 100);
+        case_status_led_lid(1, true, soc[i], start);
+        assert(case_status_led_update(&dev, CASE_LED_CASE_FULL, start) == 0);
+        assert(physical_mask == 0);
+        clock_ms = start + 150; status_led_tick(NULL);
+        assert(physical_mask == color[i]);
+        clock_ms = start + 649; status_led_tick(NULL);
+        assert(physical_mask == color[i]);
+        clock_ms = start + 650; status_led_tick(NULL);
+        assert(physical_mask == 0);
+        clock_ms = start + 800; status_led_tick(NULL);
+        assert(physical_mask == GREEN);
+        case_status_led_lid(1, true, 0, start + 850);
+        assert(!battery_event.pending && !battery_event.active);
+    }
+    case_status_led_lid(0, true, 500, 11000);
+    case_status_led_lid(1, true, 500, 11100);
+    assert(case_status_led_update(&dev, CASE_LED_FAULT, 11100) == 0);
+    assert(!battery_event.pending && !battery_event.active);
+    clock_ms = 11250; status_led_tick(NULL);
+    assert(physical_mask != (RED | GREEN));
+    /* Existing USB confirmation is shown before a pending lid indication. */
+    case_status_led_lid(0, true, 500, 12000);
+    case_status_led_usb(true, 12100);
+    case_status_led_lid(1, true, 500, 12100);
+    assert(case_status_led_update(&dev, CASE_LED_OFF, 12100) == 0);
+    clock_ms = 12250; status_led_tick(NULL);
+    assert(physical_mask == GREEN);
+    clock_ms = 12850; status_led_tick(NULL);
+    assert(physical_mask == 0 && battery_event.active);
+    clock_ms = 13000; status_led_tick(NULL);
+    assert(physical_mask == (RED | GREEN));
+    fail_write = true;
+    clock_ms = 13500; status_led_tick(NULL);
+    assert(!battery_event.active && !battery_event.pending);
+    fail_write = false;
+    assert(case_status_led_init(&dev) == 0);
+    assert(case_status_led_update(&dev, CASE_LED_OFF, 13600) == 0);
+    assert(physical_mask == 0);
+    puts("PASS: LED writes, USB and battery pulses, thresholds, restore, fault and I2C failure");
 }

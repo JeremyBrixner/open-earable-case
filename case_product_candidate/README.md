@@ -1,6 +1,12 @@
-# Case product candidate 0.5.13 — Eaton NTC
+# Case product candidate 0.5.14 — Eaton NTC
 
-Current changes and supervised hardware checks:
+Version 0.5.14 adds a short lid-opening battery indication; see
+[`docs/FIRMWARE_0514.md`](../docs/FIRMWARE_0514.md). The user confirmed all
+three colors on their Case. The signed 0.5.14 USB update is in `releases/`;
+the 0.5.13 reference image remains unchanged. Editing these sources or
+downloading the repository does not update a physical Case.
+
+Inherited charging behavior and checks for the 0.5.13 base:
 [`docs/FIRMWARE_0513.md`](../docs/FIRMWARE_0513.md).
 Research measurements and historical development snapshots are archived
 privately, not included in this publication snapshot.
@@ -18,6 +24,11 @@ remain active and must be validated on the actual hardware.
 
 ## User-visible behavior
 
+- On a confirmed closed-to-open lid transition, show one 500-ms battery pulse:
+  red at <=20%, yellow at >20% through 80%, green above 80%. Initial/final dark
+  gaps make it visible over the normal status. This uses the estimated Case
+  SoC, not a new battery measurement or safety threshold. No color is invented
+  for unknown/invalid SoC. Faults and USB-connection indications take priority.
 - Product policy starts after every reboot. The charger starts automatically
   on valid USB-C. Boost starts on a stable closed-to-open lid transition and
   checks again after 24 hours of continuous powered uptime, including with the

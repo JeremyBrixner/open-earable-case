@@ -6,7 +6,7 @@ Ergänzung vom 07.12.2026: erneuter BMI270-Modellbezug über Ultra Librarian.
 
 | Bestandteil | Quelle / Basis |
 | --- | --- |
-| Case-Firmware | Eigene Projektbeiträge; aktueller Stand 0.5.13, Eaton-NTC. Externe Nordic-/Zephyr-Komponenten behalten ihre Lizenzen. |
+| Case-Firmware | Eigene Projektbeiträge; aktueller Stand 0.5.14, Eaton-NTC. Externe Nordic-/Zephyr-Komponenten behalten ihre Lizenzen. |
 | App | https://github.com/OpenEarable/app.git, Basiscommit `86d7126971c813131f61889c2c899c4c050e7fc7` plus eigene Case-Anpassungen. |
 | Gerätebibliothek | https://github.com/OpenEarable/open_earable_flutter.git, Basiscommit `fec08981e70a16c52d4f73144966150964a4bd59` plus eigene Case-Anpassungen. |
 | Elektronik | Eigener Schaltungs-/PCB-Entwurf mit eingebundenen Komponentenmodellen. Herkunft je Modell: `hardware/electronics/LIBRARIES.md`. |
