@@ -34,8 +34,9 @@ durchgeführt belegt. Thermik, Quellenwechsel, Schutzpfade und Fehlerfälle
 müssen am eigenen Aufbau geprüft werden. Bekannte Grenzen stehen in
 [SAFETY.md](SAFETY.md).
 
-Die native Onshape-Historie ist nicht enthalten. Funktion und Zuordnung
-einzelner nummerierter Exportteile sind nicht vollständig beschrieben.
+Die native Onshape-Historie ist nicht enthalten. Der Prototyp benötigt vier
+gedruckte Gehäuseteile; die Zuordnung der einzelnen nummerierten
+CAD-Exportkörper zu diesen Fertigungsteilen ist nicht vollständig beschrieben.
 Zusätzliche mechanische Zugentlastung ist im Referenzaufbau nicht vorhanden.
 
 Die CYBT-Seite der Audio-Bridge muss separat rechtmäßig bezogen werden.

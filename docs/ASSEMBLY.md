@@ -12,12 +12,15 @@ USB und sonstige Versorgungen müssen getrennt sein. Ein kurzer Durchgangston
 durch das Aufladen von Kondensatoren ist nicht automatisch ein Kurzschluss.
 
 Originale STL-Archive und ergänzende STEP-Dateien stehen in
-`hardware/mechanics/`; Zuordnung in dessen README.md. Nach Nutzerangabe vom
-30.10.2026 sind **alle gelieferten Teile zum Drucken vorgesehen**, nicht nur
-vier Teile. Namen wie „Part 6“ oder „magnet“ bleiben unverändert; daraus wird
-keine sichere Einbauposition abgeleitet. STEP enthält keine Onshape-Historie.
+`hardware/mechanics/`; Zuordnung in dessen README.md. Der Prototyp besteht
+aus **vier gedruckten Gehäuseteilen: Gehäusekörper, Deckel, Hauptinlay und
+Deckelinlay**. Die Scharniergeometrien werden mit Gehäusekörper und Deckel
+gedruckt. Die Anzahl einzelner CAD-Exportkörper ist keine Stückzahl der
+benötigten Druckteile. Namen wie „Part 6“ oder „magnet“ bleiben unverändert;
+daraus wird keine sichere Einbauposition abgeleitet. STEP enthält keine
+Onshape-Historie.
 
-Vor Montage Passung von Body, Top, Scharnierteilen und Earable-Aufnahmen
+Vor Montage Passung von Body, Top, Scharniergeometrien und Earable-Aufnahmen
 spannungsfrei prüfen. Das gelieferte Bambu-Studio-Projekt enthält Profile,
 Ausrichtungen und Platzierung; die ausgelesenen
 Druckeinstellungen wurden am 30.10.2026 vom Nutzer als tatsächlich verwendet
@@ -100,7 +103,7 @@ Lötarbeiten nur mit getrenntem Akku, USB und J-Link durchführen.
 | SparkFun BOB-15100 | VBUS/GND zum Versorgungseingang der Hauptplatine, CC1/CC2 zu den entsprechenden nPM1300-Anschlüssen; D+/D− separat zum Raytac-Modul. Physische Pads: Markierungen 1–6 der Anschlussübersicht. |
 | Zwei Earable-USB-Stecker | Vorgesehene geregelte Boost-5-V-/GND-Zweige; Richtung/Polung spannungsfrei und vor Einsetzen der OE2 prüfen. Nicht mit Akkuanschlüssen verwechseln. |
 | Hall-Sensor / Magnete | Positionen und Größen siehe Abschnitt 1. Getestete Zuordnung RAW 1 offen / RAW 0 geschlossen; Magnetpolung bei Montage entsprechend prüfen. |
-| Kühlkörper | Fischer ICK SMD A 5 SA; mit Wärmeleitkleber direkt auf dem nPM1300 montiert (Montageposition vom Nutzer am 25.11.2026 bestätigt). Das Innenaufbau-Foto unten zeigt den schwarzen Rippenkühlkörper auf der Bauteilseite nahe dem angeschlossenen USB-/Akkuleitungsbündel. Die früher als vorhanden genannte WLFT-404-Folie ist nicht automatisch als verwendete Befestigung belegt. Keine leitfähigen Kontakte kurzschließen. |
+| Kühlkörper | Fischer ICK SMD A 5 SA; mit einem Wärmeleitpad auf der Gehäuseoberseite des nPM1300 befestigt und thermisch angekoppelt. Das Innenaufbau-Foto unten zeigt den schwarzen Rippenkühlkörper auf der Bauteilseite nahe dem angeschlossenen USB-/Akkuleitungsbündel. Eine genaue Produktbezeichnung des verwendeten Pads ist nicht festgelegt. Keine leitfähigen Kontakte kurzschließen. |
 | SWD | SWDIO, SWDCLK, GND, VTref und optional nRESET gemäß Schaltplan; Erstflash siehe FIRST_FLASH.md. |
 
 Die SWD-Leitungen vor dem Akkuanschluss an die vorgesehenen Pads anlöten und
@@ -125,7 +128,8 @@ nicht aus einem äußeren Gehäusefoto erraten.
 Originalaufnahme aus den Präsentationsunterlagen: Der Kühlkörper ragt im
 Bild links von der schräg stehenden Hauptplatine heraus, direkt unter dem
 Leitungsbündel. Die Klebestelle ist im Foto verdeckt; laut Nutzerbestätigung
-sitzt der Kühlkörper direkt auf dem nPM1300 und ist mit Wärmeleitkleber befestigt.
+sitzt der Kühlkörper auf der Gehäuseoberseite des nPM1300; die Befestigung
+und thermische Ankopplung erfolgen über ein Wärmeleitpad.
 
 ## 4. Isolieren, befestigen und Deckel prüfen
 
@@ -166,7 +170,8 @@ FIRST_FLASH.md). Bisherige Builds, J-Link-Recovery und USB-Updates am
 Prototyp sind von einem unabhängigen vollständigen Nachbau nach dieser
 Anleitung zu unterscheiden; letzterer ist hier nicht als durchgeführt belegt.
 Nutzerergänzung vom 30.10.2026: keine zusätzliche Zugentlastung; NTC mit
-Isolierband und Kupferklebeband, Kühlkörper mit Wärmeleitkleber befestigt.
+Isolierband und Kupferklebeband. Für die Kühlkörperbefestigung gilt die
+Klarstellung vom 25.11.2026: Wärmeleitpad auf der Gehäuseoberseite des nPM1300.
 Die benötigten Platinenpads sind jetzt in der Anschlussübersicht zugeordnet.
 Der SEGGER J-Link BASE Compact V13 und seine direkte 20-polige SWD-Belegung
 sind in FIRST_FLASH.md dokumentiert. Die Kühlkörpermontage direkt auf dem

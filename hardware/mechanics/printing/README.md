@@ -56,6 +56,11 @@ gespeichert. Es wurde weder neu angeordnet noch neu gesliced. Die Namen
 mehrteiliger Objektgruppen sind nicht mit einzeln gedruckten STL-Dateien
 gleichzusetzen. Enthalten sind auch Vorschaubilder der Druckplatte.
 
+Diese Inventarliste beschreibt den gespeicherten 3MF-Inhalt, nicht die
+Fertigungsstückliste des montierten Cases. Dieses benötigt vier Druckteile:
+Gehäusekörper, Deckel, Hauptinlay und Deckelinlay. Einzelne Teilvolumen
+dürfen nicht als zusätzliche separat zu druckende Gehäuseteile gezählt werden.
+
 Das Archiv enthält keinen `.gcode` und kein belastbares Druckabschluss-
 protokoll. Druckdauer und verbrauchte Filamentmenge sind darin nicht belegt.
 

@@ -10,10 +10,16 @@ Dort sind vier passend benannte STL-Dateien, ihre Quellen und die Änderungen
 der Montage dokumentiert. Die alten STEP-Dateien und Druckeinstellungen
 sind nicht automatisch der Revision v2 zugeordnet.
 
-Alle vom Nutzer gelieferten Teile sind nach seiner Klarstellung vom
-30.10.2026 zum Drucken vorgesehen. Die frühere Annahme von vier Druckteilen
-wird nicht weiterverwendet. Einzelne Originalnamen sind noch funktional
-zuzuordnen; die Namen werden nicht eigenmächtig umgedeutet oder gelöscht.
+Für den aufgebauten Prototyp werden vier Gehäuseteile gedruckt:
+Gehäusekörper, Deckel, Hauptinlay und Deckelinlay. Die Scharniergeometrien
+sind in Gehäusekörper und Deckel integriert. Dieser Druckumfang entspricht
+der Klarstellung des Nutzers vom 25.11.2026 und der Ausarbeitung.
+
+Die nachfolgend aufgeführten 20 STEP-Dateien und die STL-Archive bilden den
+vorhandenen CAD-Exportbestand ab. Ihre Dateizahl ist nicht die Anzahl der
+separat zu druckenden Gehäuseteile. Nummerierte Exportkörper dürfen deshalb
+nicht pauschal als zusätzliche Fertigungsteile interpretiert werden.
+Die Originaldateien und ihre Namen bleiben unverändert erhalten.
 
 | Dateien | Inhalt |
 | --- | --- |
@@ -21,7 +27,7 @@ zuzuordnen; die Namen werden nicht eigenmächtig umgedeutet oder gelöscht.
 | `Part Studio 1-48.zip` | Zwei ursprüngliche STL-Dateien: Part 6 und Part 7. |
 | `step/studio-10/` | STEP-Dateien Part 6 und Part 7, aus dem neu gelieferten Ordner Part Studio 1-10. |
 | `step/studio-11/` | 18 STEP-Dateien mit zu den STL-Originalnamen passenden Bauteilen, aus Part Studio 1-11. |
-| `manifest.json` | Eindeutige STEP-zu-STL-Dateinamen-Zuordnung, STEP-Prüfsummen und dokumentierte Druckabsicht. |
+| `manifest.json` | STEP-zu-STL-Dateinamen-Zuordnung, STEP-Prüfsummen und separat dokumentierter Druckumfang des Prototyps. |
 | `printing/` | Bambu-Studio-3MF mit vom Nutzer bestätigten Druckeinstellungen. |
 
 Die STEP-Dateien und STL-Archive wurden unverändert übernommen.
@@ -34,9 +40,10 @@ noch zu ergänzen. Native Konstruktionshistorie nicht als vorhanden behaupten.
 Druckeinstellungen und Ausrichtungen sind für das zusätzlich gelieferte
 3MF dokumentiert und wurden am 30.10.2026 vom Nutzer als tatsächlich beim
 Druck verwendet bestätigt (siehe `printing/README.md`).
-Die funktionale Montage, Klemmhalterungen und Magnetzuordnung sind aus der
-Ausarbeitung in `docs/ASSEMBLY.md` übernommen. Die Einzelzuordnung jedes
-nummerierten Exportteils ist davon getrennt noch nicht vollständig belegt.
+Die funktionale Montage der vier Gehäuseteile, Klemmhalterungen und
+Magnetzuordnung sind in `docs/ASSEMBLY.md` beschrieben. Die Zuordnung jedes
+nummerierten Exportkörpers zu den vier Fertigungsteilen ist davon getrennt
+noch nicht vollständig dokumentiert.
 Der Geometriename `magnet` ist kein Ersatz für die in HARDWARE.md
 beschriebenen realen Magnete. Prototypfotos und Montagehinweise:
 [`docs/ASSEMBLY.md`](../../docs/ASSEMBLY.md).

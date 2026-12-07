@@ -9,141 +9,129 @@
       "step": "step/studio-10/Part Studio 1 - Part 6.step",
       "sha256": "70131853331f6627705f6f065aec25aa82b8074a809b32acaf0b94bc4f565a7a",
       "stl_archive": "Part Studio 1-48.zip",
-      "stl_entry": "Part Studio 1 - Part 6.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 6.stl"
     },
     {
       "step": "step/studio-10/Part Studio 1 - Part 7.step",
       "sha256": "d9e0b3448e00e269b62a578240dacede209b6d0f3de634de2b58e4d4df56654b",
       "stl_archive": "Part Studio 1-48.zip",
-      "stl_entry": "Part Studio 1 - Part 7.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 7.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Body.step",
       "sha256": "5c4d863ab725e1b0d8a3df3d6be3ebeb3fb9a1d2aa94c45ced2fed66a50ee712",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Body.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Body.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Hinge Left.step",
       "sha256": "f11585656444667b7d468253203d0ab6c0fa6c423c7d400fc15f330a4de4d22a",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Hinge Left.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Hinge Left.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Hinge Mid.step",
       "sha256": "f118972165a46138da69f1a85407a0dcf5aa282cd8831bd164700ec14a613390",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Hinge Mid.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Hinge Mid.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Hinge Right.step",
       "sha256": "615e9a9efbc7cd4ffb0212c034133cf136f147153654b738716eab3c7f42ddf0",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Hinge Right.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Hinge Right.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 15.step",
       "sha256": "238c3566f284120997cfb7c05e6500ed3beaf21e362c1287a12530b00fb17665",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 15.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 15.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 16.step",
       "sha256": "a5efeaa377907f6d83180c528b7aca80faaf949afdbe0c73ae378cf54f7c056b",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 16.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 16.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 17.step",
       "sha256": "1ef0b144842f771c45b6d397002704eb031d92fa4ca8b71fd2cca3b17173918e",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 17.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 17.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 18.step",
       "sha256": "ced324849ae5837c0a79438c51644176fcfbf1815a7a7f34ced044a126ffe864",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 18.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 18.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 19.step",
       "sha256": "66fe4f560e0b770e16100d372f42b380b3e154a4635389b9870091f98699b8d8",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 19.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 19.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 20.step",
       "sha256": "bdf231d030c04fb6129351d5c42dbb631de6a12599e880e03e07ffbc2c0b4497",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 20.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 20.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 21.step",
       "sha256": "f94c3277ad2e223a7f603ca5d7efbe5d2bef6b8e0e3617f49e5931c7fc7318a2",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 21.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 21.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 22.step",
       "sha256": "6612487db134294f7066b5006309f1ef25d1d2ba7f3dc2c588c543e7354411ca",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 22.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 22.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 23.step",
       "sha256": "7b510d9dc21d6914c9587b969b315d3d209727d08214d53363a50c0ffcf9ae11",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 23.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 23.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 24.step",
       "sha256": "a14f87f402f41c3a888888a3f928207eab15eb3062b43b2e0af19f607281f1ce",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 24.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 24.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 25.step",
       "sha256": "cecfd8c080ad528969a61e60e2d384be9d7cba8c360dfddbef6820ecbaf0ba38",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 25.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 25.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Part 27.step",
       "sha256": "c660baa73e5021aa8f402078101e31f56e39df347f10037fd9cff8c713671f15",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Part 27.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Part 27.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - Top.step",
       "sha256": "7dbb37485fd1126de894f97b3a57cfff32dba8c08a30db03b9a5cbcce95a9fb1",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - Top.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - Top.stl"
     },
     {
       "step": "step/studio-11/Part Studio 1 - magnet.step",
       "sha256": "b40a3f8eb2a13a78d75920be3e19889b0814694810b1f641ebd04a6d5f45579e",
       "stl_archive": "Part Studio 1-47.zip",
-      "stl_entry": "Part Studio 1 - magnet.stl",
-      "print_intent": "all supplied parts, per user 2026-10-30"
+      "stl_entry": "Part Studio 1 - magnet.stl"
     }
-  ]
+  ],
+  "prototype_printed_parts": [
+    "Gehäusekörper",
+    "Deckel",
+    "Hauptinlay",
+    "Deckelinlay"
+  ],
+  "print_scope_confirmed_on": "2026-11-25",
+  "print_scope_note": "Vier gedruckte Gehäuseteile gemäß Nutzerklarstellung. Die Anzahl der CAD-Exportdateien ist keine Fertigungsstückzahl; die Originalgeometrien und STEP/STL-Zuordnungen bleiben unverändert."
 }

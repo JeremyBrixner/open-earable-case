@@ -20,8 +20,8 @@ Das Case ist ein Entwicklungsprototyp. Der Nachbau erfordert Erfahrung mit Elekt
 | USB-C-Breakout | 1× SparkFun BOB-15100 |
 | Kühlkörper | 1× Fischer Elektronik ICK SMD A 5 SA |
 | Magnete | Je 1× 5 × 5 × 2 mm und 10 × 5 × 2 mm |
-| Gedruckte Gehäuseteile | Ein vollständiger Satz gemäß Mechanikunterlagen |
-| Montagematerial | Leitungen, Lötmaterial, Wärmeleitkleber sowie Isolier- und Kupferklebeband |
+| Gedruckte Gehäuseteile | Vier Teile: Gehäusekörper, Deckel, Hauptinlay und Deckelinlay |
+| Montagematerial | Leitungen, Lötmaterial, Wärmeleitpad sowie Isolier- und Kupferklebeband |
 
 Die [PCB-Stückliste](hardware/electronics/manufacturing/BOM-nordic.csv)
 enthält die auf der Hauptplatine vorgesehenen Komponenten. Externe Bauteile
@@ -71,13 +71,13 @@ Alle Löt- und Verdrahtungsarbeiten zunächst bei getrenntem Akku und abgezogene
 2. **Elektronik vorbereiten:** Akku-NTC anstelle von R24 anschließen. USB-C-Breakout und Hall-Sensor gemäß Schaltplan mit der Hauptplatine verbinden. Beim Breakout werden neben VBUS/GND auch CC1/CC2 und die USB-Datenleitungen angeschlossen.
 3. **SWD-Leitungen vorbereiten:** Anschlussleitungen für SWDIO, SWDCLK, GND und VTref an die vorgesehenen Pads der Platine anlöten; optional zusätzlich nRESET. Die Zuordnung zum verwendeten J-Link anhand der [Erstprogrammierungsanleitung](docs/FIRST_FLASH.md) prüfen. VTref dient zur Erkennung der Zielspannung und ist keine Versorgung der Platine. Die Leitungen für die Erstprogrammierung zugänglich lassen.
 4. **Temperaturüberwachung befestigen:** Den NTC mittig am Akku mit Isolierband und Kupferklebeband befestigen. Die Anschlussbeinchen des NTC müssen vollständig isoliert sein, damit sie keine anderen Bauteile oder leitfähigen Flächen berühren. Das leitfähige Kupferband darf keine elektrischen Anschlüsse überbrücken.
-5. **Kühlkörper montieren:** Den Kühlkörper mit Wärmeleitkleber direkt auf dem nPM1300 befestigen und den Kleber entsprechend seinen Verarbeitungshinweisen aushärten lassen.
+5. **Kühlkörper montieren:** Den Kühlkörper mit einem Wärmeleitpad auf der Gehäuseoberseite des nPM1300 befestigen und thermisch ankoppeln.
 6. **Verdrahtung erneut prüfen:** Anschlussbelegung und Polung kontrollieren. Die noch unversorgte Baugruppe erneut auf Kurzschlüsse prüfen.
 7. **Akku anlöten:** Die tatsächliche Polarität der Akkuleitungen mit dem Multimeter feststellen. Anschließend die Anschlussleitungen des Akkupacks an die vorgesehenen BAT- und GND-Pads der Platine anlöten. Freie Leitungsenden einzeln isoliert halten und Kurzschlüsse vermeiden. Ab diesem Schritt ist die Platine als versorgt zu behandeln, weitere Lötarbeiten nur nach erneutem Trennen des Akkus durchführen.
 8. **Erstprogrammierung und Funktionsprüfung:** Firmware gemäß Erstprogrammierungsanleitung installieren. Versorgungsspannungen, Temperaturwerte, Deckelerkennung sowie Lade- und Ausgangsfunktionen prüfen, bevor die Elektronik endgültig eingebaut wird.
 9. **Bauteile einsetzen:** USB-C-Breakout, Hauptplatine und Akku in den vorgesehenen Haltestrukturen des Gehäuses positionieren. Leitungen dürfen nicht gequetscht oder durch scharfe Kanten beschädigt werden.
 10. **Hall-Sensor und Magnete einsetzen:** Den Hall-Sensor in die vorgesehene Aufnahme im Hauptinlay einsetzen. Die Gehäuseoberseite zeigt nach oben zum Deckelmagneten. Den 5 × 5 × 2-mm-Magneten im Hauptinlay und den 10 × 5 × 2-mm-Magneten im Deckel positionieren; der Deckelmagnet wird durch das Deckelinlay gehalten. Vor dem endgültigen Befestigen die Funktion prüfen: Deckel geöffnet → `HALL RAW:1`, Deckel geschlossen → `HALL RAW:0`. Beide Zustände müssen stabil erkannt werden.
-11. **Gehäuse zusammensetzen:** Hauptinlay, Deckel und Scharnierteile einsetzen. Die Kopfhörer müssen ohne übermäßigen Druck auf die Ladeanschlüsse passen.
+11. **Gehäuse zusammensetzen:** Die vier Druckteile Gehäusekörper, Deckel, Hauptinlay und Deckelinlay zusammenfügen. Die Scharniergeometrien sind in Gehäusekörper und Deckel integriert und werden ineinandergesteckt. Die Kopfhörer müssen ohne übermäßigen Druck auf die Ladeanschlüsse passen.
 
 Widerstands- und Durchgangsmessungen nur an der spannungsfreien Baugruppe durchführen. Nach dem Zusammenbau Deckelerkennung und Ladefunktion erneut prüfen.
 

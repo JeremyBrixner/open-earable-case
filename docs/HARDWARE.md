@@ -17,8 +17,8 @@ tatsächlichen Bestückungszustands und keine elektrische Freigabe.
 | USB-C-Eingang | SparkFun **BOB-15100**, Händler SF15100svg, EAN 4060137053450; Nutzerbestätigung 29.10.2026. Nicht die nur empfohlenen Alternativen BOB-23055/BOB-16998. |
 | Magnete | 5×5×2 mm im Hauptinlay, 10×5×2 mm im Deckel, dort durch Deckelinlay gehalten; Zuordnung aus der Ausarbeitung. Material/Güte noch nicht benannt. |
 | Kühlkörper | Fischer Elektronik **ICK SMD A 5 SA**, am 25.09.2026 als vorhanden genannt. |
-| Wärmeleitfolie | Fischer Elektronik **WLFT 404 27×27**, selbstklebend, am 25.09.2026 als vorhanden genannt; tatsächliche Verwendung nicht aus der Besitzangabe abgeleitet. |
-| Befestigungsmaterialien | Nutzerangabe 30.10.2026: NTC mit Isolierband und Kupferklebeband am Akku; Kühlkörper mit Wärmeleitkleber montiert. Genauere Produktbezeichnungen nicht angegeben. Keine zusätzliche Zugentlastung vorhanden. |
+| Wärmeleitpad | Befestigung und thermische Ankopplung des Kühlkörpers auf der Gehäuseoberseite des nPM1300. Eine genaue Produktbezeichnung des verwendeten Pads ist nicht festgelegt. |
+| Befestigungsmaterialien | NTC mit Isolierband und Kupferklebeband am Akku; Kühlkörper mit Wärmeleitpad montiert, gemäß Klarstellung vom 25.11.2026. Keine zusätzliche Zugentlastung vorhanden. |
 
 Platine enthält nPM1300, TPS61023, BMI270, BME280, RGB-LED, passive Bauteile und
 zwei Earable-USB-Stecker laut Fertigungs-BOM. Der optionale externe BME680 ist
@@ -41,12 +41,15 @@ in der aktuellen Produktfirmware deaktiviert und kein erforderliches Produktteil
   und das Fehlen einer zusätzlichen Zugentlastung sind durch Nutzerangabe
   dokumentiert. Die markierte Padliste steht jetzt in ASSEMBLY.md; genaue
   Kühlkörper-Einbaulage zeigt das ergänzte Innenaufbau-Foto; laut Nutzerangabe
-  vom 25.11.2026 ist er mit Wärmeleitkleber direkt auf dem nPM1300 befestigt.
+  vom 25.11.2026 ist er mit einem Wärmeleitpad auf der Gehäuseoberseite des
+  nPM1300 befestigt und thermisch angekoppelt.
   Die direkte 20-polige SWD-Belegung des
   verwendeten SEGGER J-Link BASE Compact V13 steht in FIRST_FLASH.md.
 - Zwei ursprüngliche STL-Archive und 20 ergänzende STEP-Dateien sind
-  zugeordnet. Alle gelieferten Teile werden laut Nutzer gedruckt; die
-  Funktion nummerierter Teile bleibt zu benennen. Die Druckeinstellungen
+  nach Dateinamen zugeordnet. Der Prototyp benötigt vier gedruckte
+  Gehäuseteile: Gehäusekörper, Deckel, Hauptinlay und Deckelinlay.
+  Die Zuordnung der nummerierten CAD-Exportkörper zu diesen Fertigungsteilen
+  bleibt zu präzisieren. Die Druckeinstellungen
   im Bambu-Studio-Projekt wurden vom Nutzer bestätigt; siehe
   `hardware/mechanics/printing/README.md` im Repository.
 - Onshape-Featurebaum bzw. zugängliche versionierte Originalquelle fehlt
