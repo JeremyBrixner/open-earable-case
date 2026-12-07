@@ -2,6 +2,7 @@
 
 Stand: 25.11.2026. Diese Übersicht beschreibt den aktuellen Nachbaustand.
 Private Versuchsaufzeichnungen und alte Entwicklungsstände werden nicht verteilt.
+Ergänzung vom 07.12.2026: erneuter BMI270-Modellbezug über Ultra Librarian.
 
 | Bestandteil | Quelle / Basis |
 | --- | --- |
@@ -9,6 +10,7 @@ Private Versuchsaufzeichnungen und alte Entwicklungsstände werden nicht verteil
 | App | https://github.com/OpenEarable/app.git, Basiscommit `86d7126971c813131f61889c2c899c4c050e7fc7` plus eigene Case-Anpassungen. |
 | Gerätebibliothek | https://github.com/OpenEarable/open_earable_flutter.git, Basiscommit `fec08981e70a16c52d4f73144966150964a4bd59` plus eigene Case-Anpassungen. |
 | Elektronik | Eigener Schaltungs-/PCB-Entwurf mit eingebundenen Komponentenmodellen. Herkunft je Modell: `hardware/electronics/LIBRARIES.md`. |
+| BMI270-KiCad-Modell | Ultra-Librarian-Paket `ul_BMI270`, erneut bezogen am 07.12.2026 im Format KiCAD v6+. Originaldateien und Projektzuordnung sind im [Bezugsnachweis](../hardware/electronics/BMI270_PROVENANCE.md) dokumentiert. Keine MIT-Neulizenzierung. |
 | Mechanik | Eigene STL-/STEP-Entwürfe; Dateizuordnung in `hardware/mechanics/manifest.json`. |
 | Druckprojekt | Bambu-Studio-Projekt des Referenzdrucks. Einstellungen und Hinweise unter `hardware/mechanics/printing/`. |
 | Montagefotos | Eigene Prototypaufnahmen. GPS-/persönliche EXIF-Metadaten entfernt; Bildinhalt und technische Ausrichtung erhalten. |

@@ -32,7 +32,7 @@ dem gespeicherten Entwurfsstand, nicht automatisch aktuellen Herstellerbibliothe
 Bei tatsächlichem Aktualisieren eines PCBs aus Libraries deshalb Unterschiede
 prüfen und keine blinde Übernahme durchführen.
 
-## Herkunfts- und Rechteprüfung vom 25.11.2026
+## Herkunfts- und Rechteprüfung vom 25.11.2026, ergänzt am 07.12.2026
 
 Die ursprünglichen Downloadpakete wurden mit den enthaltenen Projektmodellen
 verglichen. Geprüft wurden elektrische Pin-Signaturen und Padgeometrien,
@@ -44,7 +44,7 @@ bei diesem Vergleich normalisiert. Die Projektdateien selbst wurden nicht verän
 | --- | --- | --- |
 | nPM1300: `2026-06-17_09-33-19.kicad_sym`, `QFN32_5X5_NOR` | Ultra-Librarian-Paket `ul_NPM1300-QEAA-R7` | Pin-Signaturen und alle 33 Padgeometrien stimmen überein. |
 | TPS61023: `2026-06-08_09-30-11.kicad_sym`, `DRL0006A` | Ultra-Librarian-Paket `ul_TPS61023DRLR` | Pin-Signaturen und alle 6 Padgeometrien stimmen überein. |
-| BMI270: `2026-06-18_08-59-48.kicad_sym`, `BMI270_BOS` | Downloadarchiv `BMI270.zip`; Downloadmetadaten verweisen auf DigiKey. Die frühere Zuordnung als direkter Bosch-Download ist damit nicht belegt. | Pin-Signaturen und alle 14 Padgeometrien stimmen überein. Das Archiv enthält keinen Lizenznachweis für die Weitergabe. |
+| BMI270: `2026-06-18_08-59-48.kicad_sym`, `BMI270_BOS` | Erneuter Bezug des Pakets `ul_BMI270` über das reguläre Ultra-Librarian-Portal am 07.12.2026, Format KiCAD v6+. Die frühere DigiKey-Zuordnung bleibt historische Herkunftsinformation, nicht die Grundlage der jetzigen Weitergabe. | Die neuen Originaldateien sind bytegleich mit den früher geprüften Downloadoriginalen. Alle 14 Symbolpins und 14 Padgeometrien stimmen mit dem Projekt überein. Einbindung unter den Ultra-Librarian-Bedingungen, keine MIT-Neulizenzierung. [Bezugsnachweis](BMI270_PROVENANCE.md). |
 | Raytac MDBT53: `New_Library.kicad_sym`, `MDBT53` | Laut ausdrücklicher Nutzerbestätigung vom 25.11.2026 Symbol und Footprint selbst in KiCad anhand der Pinbelegung und Maße des Raytac-Datenblatts erstellt, keine fertige Bibliothek importiert | Als eigener Projektbeitrag unter Root-MIT eingeordnet, auf Grundlage dieser Nutzerbestätigung. Das fremde Datenblatt und die Raytac-Originalbibliothek werden dadurch nicht unter MIT gestellt. |
 
 Der Vergleich mit der vorhandenen Herstellerdatei `MDBT53_230719.lbr` ergab
@@ -76,20 +76,23 @@ und 41 Footprints. Eine separate Lizenzdatei oder komponentenbezogene
 Rechteaufstellung wurde darin nicht gefunden. Daraus lässt sich keine
 Weitergabeerlaubnis für die hier verwendeten Downloads ableiten.
 
-**Verbleibende Rechtefrage:** Für das BMI270-Modell ist die öffentliche
-Weitergabe nicht abschließend belegt. Das Modell bleibt als gekennzeichnete
-Projektabhängigkeit enthalten und wird nicht unter MIT neu lizenziert. Die
-[aktuelle DigiKey-Modellvereinbarung](https://www.digikey.com/en/models/9974486)
-nennt die Nutzung für interne Geschäftszwecke; eine ausdrückliche Erlaubnis
-zur öffentlichen Weitergabe konnte nicht festgestellt werden. Die zum
-ursprünglichen Download gehörenden Bedingungen bleiben zu klären. Die
-Orientierung an OE2 ersetzt diese Klärung nicht und ist kein Nachweis einer
-vollständigen Rechtefreigabe.
+### BMI270: dokumentierter erneuter Bezug vom 07.12.2026
 
-Zusätzlicher Hinweis für die Klärung: Ultra Librarian bietet ein
-[BMI270-Modell](https://cad.ultralibrarian.com/orcad/Home/Part?partUuid=3819b1a2-c3d2-11ec-9033-0a34d6323d74)
-an. Dieses Angebot belegt nicht automatisch die Bedingungen des vorhandenen
-Downloadarchivs.
+Das Modell wurde über die [reguläre Ultra-Librarian-Modellseite](https://app.ultralibrarian.com/details/3819b1a2-c3d2-11ec-9033-0a34d6323d74/Bosch-Sensortec/BMI270)
+erneut bezogen und gegen den bestehenden Projektstand geprüft. Die dort beim
+Bezug angezeigten Bedingungen erlauben in Abschnitt 2 die Einbindung rechtmäßig
+bezogener Modelle in Entwürfe, die auch für Open-Source-Zwecke verteilt werden
+dürfen. Die Weitergabe erfolgt als Abhängigkeit dieses konkreten Entwurfs,
+nicht als eigenständig unter MIT angebotene Komponentenbibliothek. Fremde
+Rechte und Hinweise bleiben erhalten.
+
+Dieser neue Bezug ersetzt für den Veröffentlichungsstand die bisher nicht
+belegte Weitergabegrundlage des BMI270-Modells. Er ist keine rückwirkende
+Aussage über die Bedingungen des früheren DigiKey-Downloads. Das bloße
+Umbenennen oder Kennzeichnen einer Drittdatei hätte dafür nicht genügt.
+Originaldateien, SHA-256-Prüfsummen und Umfang des technischen Vergleichs
+sind im [BMI270-Bezugsnachweis](BMI270_PROVENANCE.md) dokumentiert.
+Schaltpläne, Leiterplatte und bestehende Bibliotheksmodelle wurden nicht geändert.
 
 Standard-KiCad-Bibliotheken werden separat installiert. Für sie gilt die
 [KiCad-Bibliothekslizenz mit Entwurfsausnahme](https://www.kicad.org/libraries/license/),

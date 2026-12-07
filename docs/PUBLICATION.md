@@ -2,6 +2,7 @@
 
 Stand: 25.11.2026. Die Repository-Sichtbarkeit wird durch diese Dateibereinigung
 nicht geändert. Ein Entwicklungsprototyp ist keine freigegebene Produktfirmware.
+Ergänzung vom 07.12.2026: BMI270-Bezug und Modellbedingungen aktualisiert.
 
 ## Nachbau-Snapshot statt Forschungsarchiv
 
@@ -40,12 +41,17 @@ Die projektbezogenen Symbole und Footprints bleiben nach dem strukturellen
 Vorbild des offiziellen OE2-Hardwarepakets im Platinenprojekt enthalten.
 Dies ist keine pauschale Lizenzfreigabe fremder Modelle.
 
-BMI270 konnte dem vorhandenen Downloadarchiv zugeordnet werden; dessen
-Downloadmetadaten verweisen auf DigiKey, nicht auf einen belegten direkten
-Bosch-Download. Ein Nachweis der öffentlichen Weitergaberechte fehlt weiterhin.
-Das Modell bleibt als gekennzeichnete Drittkomponente enthalten, ohne
-MIT-Neulizenzierung. Vor öffentlicher Freigabe bleibt diese Rechtefrage zu
-klären; das OE2-Vorbild ist dafür kein Erlaubnisnachweis.
+Für BMI270 wurde am 07.12.2026 ein neues KiCad-v6+-Paket über das reguläre
+Ultra-Librarian-Portal bezogen. Symbol und Standard-Footprint sind bytegleich
+mit den zuvor geprüften Downloadoriginalen. Die Pinbelegung und Padgeometrie
+stimmen mit den projektbezogenen Bibliotheken überein. Abschnitt 2 der beim
+neuen Bezug angezeigten Bedingungen erlaubt die Einbindung rechtmäßig
+bezogener Modelle in Entwürfe, die auch für Open-Source-Zwecke verteilt werden.
+Diese Bedingungen sind die dokumentierte Grundlage für die Einbindung des
+BMI270-Modells im Veröffentlichungsstand, nicht eine Freigabe aufgrund des
+OE2-Vorbilds oder der früheren DigiKey-Metadaten. Das Modell bleibt von der
+Root-MIT-Lizenz ausgenommen. Quelle, Bedingungen und Prüfsummen stehen im
+[BMI270-Bezugsnachweis](../hardware/electronics/BMI270_PROVENANCE.md).
 
 Für Raytac bestätigte der Nutzer am 25.11.2026 ausdrücklich die eigene Zeichnung
 von Symbol und Footprint in KiCad auf Grundlage des Datenblatts, ohne Import

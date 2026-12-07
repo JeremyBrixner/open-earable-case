@@ -37,8 +37,10 @@ einzelner nummerierter Exportteile sind nicht vollständig beschrieben.
 Zusätzliche mechanische Zugentlastung ist im Referenzaufbau nicht vorhanden.
 
 Die CYBT-Seite der Audio-Bridge muss separat rechtmäßig bezogen werden.
-Herkunft und noch offene Weitergaberechte einzelner KiCad-Modelle stehen in
+Herkunft und Nutzungsbedingungen der projektbezogenen KiCad-Modelle stehen in
 [den Bibliothekshinweisen](../hardware/electronics/LIBRARIES.md).
+Der erneute BMI270-Bezug über Ultra Librarian vom 07.12.2026 ist dort mit
+Prüfsummen und den Bedingungen für die Einbindung in diesen Entwurf dokumentiert.
 Die MIT-Lizenz eigener Beiträge ersetzt keine fremden Rechte.
 
 Für die öffentliche Freigabe außerdem [PUBLICATION.md](PUBLICATION.md) beachten.
