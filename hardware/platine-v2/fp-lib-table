@@ -1,0 +1,9 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MDBT53") (type "KiCad") (uri "${KIPRJMOD}/MDBT53.pretty") (options "") (descr ""))
+	(lib (name "MDBT53_230719") (type "KiCad") (uri "${KIPRJMOD}/MDBT53.pretty") (options "") (descr "Alias for existing symbol default"))
+	(lib (name "footprints_TPS61023") (type "KiCad") (uri "${KIPRJMOD}/footprints_TPS61023.pretty") (options "") (descr "Recovered from saved PCB"))
+	(lib (name "footprints_NPM1300") (type "KiCad") (uri "${KIPRJMOD}/footprints_NPM1300.pretty") (options "") (descr "Recovered from saved PCB"))
+	(lib (name "footprints_BMI270") (type "KiCad") (uri "${KIPRJMOD}/footprints_BMI270.pretty") (options "") (descr "Recovered from saved PCB"))
+  (lib (name "CaseV2") (type "KiCad") (uri "${KIPRJMOD}/CaseV2.pretty") (options "") (descr "Local V2 module, inductor, translator and service pads"))
+)

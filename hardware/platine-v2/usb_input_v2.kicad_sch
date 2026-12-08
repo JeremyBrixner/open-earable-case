@@ -1,0 +1,931 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c35d482d-ef78-4349-b34e-e1bd5ff1deff")
+	(paper "A4")
+	(lib_symbols
+		(symbol "CaseV2:DX07S024JA2_USB2_Input"
+			(pin_names
+				(offset 1)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 26.67 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "DX07S024JA2R1200"
+				(at 0 24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "CaseV2:USB_C_Receptacle_JAE_DX07S024JA2R1200"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0d4efa2966f6032504d80d8753c5e7ff.pdf?productCode=C3197801"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "USB-C input; USB2 D+/D- and nPM CC1/CC2; SS/SBU not used"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(symbol "DX07S024JA2_USB2_Input_0_1"
+				(rectangle
+					(start -10.16 20.32)
+					(end 10.16 -17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "DX07S024JA2_USB2_Input_1_1"
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 15.24 0)
+					(length 5.08)
+					(name "TX1+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 12.7 0)
+					(length 5.08)
+					(name "TX1-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 10.16 180)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 10.16 0)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 7.62 0)
+					(length 5.08)
+					(name "RX2-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 5.08 0)
+					(length 5.08)
+					(name "RX2+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -7.62 0)
+					(length 5.08)
+					(name "TX2+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "TX2-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "D+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 5.08)
+					(hide yes)
+					(name "D-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "RX1-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "RX1+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -22.86 90)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "USB2 data for firmware updates. CC termination is in nPM1300; no extra Rd."
+		(exclude_from_sim no)
+		(at 35 42 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "b161bcc6-3827-4eb9-868f-0af5a10627fb")
+	)
+	(text "Superspeed and SBU unused. Existing VBUS/CC/D+/D- test points retained for service."
+		(exclude_from_sim no)
+		(at 35 49 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "eff42d96-8735-4c33-a225-8169f137aa4e")
+	)
+	(text "PCB layout is a V2 work in progress, not production released."
+		(exclude_from_sim no)
+		(at 35 56 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "f1ee1e3c-0f01-4073-812a-a4c737478a41")
+	)
+	(text "USB-C INPUT: JAE DX07S024JA2R1200"
+		(exclude_from_sim no)
+		(at 35 35 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "fed800fb-4027-4fd6-a35b-ef2c4762363c")
+	)
+	(no_connect
+		(at 74.93 105.41)
+		(uuid "035379ed-abf3-4576-a5e8-2b3460ddec5b")
+	)
+	(no_connect
+		(at 74.93 102.87)
+		(uuid "3d6ffbe3-6a2e-49d7-9178-28fd955f640d")
+	)
+	(no_connect
+		(at 74.93 90.17)
+		(uuid "5146b3a7-6381-4437-8e9b-71e6fa841d35")
+	)
+	(no_connect
+		(at 74.93 107.95)
+		(uuid "7e97b17c-51a8-458b-9a75-36d8363d097c")
+	)
+	(no_connect
+		(at 74.93 85.09)
+		(uuid "97993a9f-8a58-4100-b40d-a5a078d72dd9")
+	)
+	(no_connect
+		(at 74.93 87.63)
+		(uuid "addd2e96-6b99-4456-ad30-a9589727d199")
+	)
+	(no_connect
+		(at 74.93 97.79)
+		(uuid "d32bbc8c-ba45-4504-af60-a4baa46bef86")
+	)
+	(no_connect
+		(at 74.93 92.71)
+		(uuid "db619e82-72b4-4eaf-b0f2-49d36c599041")
+	)
+	(no_connect
+		(at 74.93 95.25)
+		(uuid "e0f9d638-6e30-438c-8cb5-0726f0cc489c")
+	)
+	(no_connect
+		(at 74.93 100.33)
+		(uuid "fa7b8e1d-c8c1-4980-9688-a354ca4e0373")
+	)
+	(global_label "D+_in"
+		(shape input)
+		(at 105.41 97.79 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "6bd05f65-b0ba-4888-8c33-bb03a506c707")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.41 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CC1"
+		(shape input)
+		(at 105.41 90.17 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "81d1c514-4f30-48d4-8568-b8b3e366b9b5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.41 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "VBUS_in"
+		(shape input)
+		(at 105.41 85.09 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "8544baed-e022-4109-bd6c-dcf52c466d03")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.41 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "D-_in"
+		(shape input)
+		(at 105.41 100.33 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "97a44c74-895d-40c2-b57d-d319c89dfb83")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.41 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 87.63 123.19 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "cb4bfd3f-3d8b-405a-b1df-d1c568551e5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape input)
+		(at 90.17 123.19 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "ee92ca93-e0b5-4cb6-820c-157858f725f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 90.17 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CC2"
+		(shape input)
+		(at 105.41 92.71 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "eed7f013-984e-4df3-9936-a679257138fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.41 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CaseV2:DX07S024JA2_USB2_Input")
+		(at 90.17 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a72ae647-b613-4e4b-b9c4-b5e534bc4eaf")
+		(property "Reference" "JUSB1"
+			(at 90.17 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "DX07S024JA2R1200"
+			(at 90.17 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "CaseV2:USB_C_Receptacle_JAE_DX07S024JA2R1200"
+			(at 90.17 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0d4efa2966f6032504d80d8753c5e7ff.pdf?productCode=C3197801"
+			(at 90.17 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "A1"
+			(uuid "7a023d2f-59dd-4a47-919e-d040d571f89d")
+		)
+		(pin "A2"
+			(uuid "8953f63e-e36d-4480-8870-2bc5297ec440")
+		)
+		(pin "A3"
+			(uuid "f0131f71-8d56-4917-bb97-15537b401131")
+		)
+		(pin "A4"
+			(uuid "23fedb2a-7ab5-474f-aa15-901fb4284f20")
+		)
+		(pin "A5"
+			(uuid "392e859a-75a8-4625-92c9-37f711bdb86a")
+		)
+		(pin "A6"
+			(uuid "87055b18-5506-47e1-a913-ad69ba436246")
+		)
+		(pin "A7"
+			(uuid "f24d3350-9194-474d-a037-f6855b9d76dc")
+		)
+		(pin "A8"
+			(uuid "0d7c8078-bc66-4ac1-8fff-dfc554093a40")
+		)
+		(pin "A9"
+			(uuid "2c753cfa-6f1e-4687-9cb5-3842ad80d8bf")
+		)
+		(pin "A10"
+			(uuid "764bb0a8-0131-4246-9b39-234f3626e81d")
+		)
+		(pin "A11"
+			(uuid "1bc33268-3fd4-4335-9c70-5129af623065")
+		)
+		(pin "A12"
+			(uuid "fcdf7207-bbfe-4158-999e-72bb12c2ffca")
+		)
+		(pin "B12"
+			(uuid "5fd7e19e-d758-4580-bc83-464f5cb2da2f")
+		)
+		(pin "B11"
+			(uuid "851f608e-5de8-4935-b801-589cd8938396")
+		)
+		(pin "B10"
+			(uuid "d6e2e260-0f57-44a7-95a2-3f273b27b78d")
+		)
+		(pin "B9"
+			(uuid "30ac3d82-f511-4160-ba9a-f444a8716b13")
+		)
+		(pin "B8"
+			(uuid "d9a9e38d-9ab2-4abf-996b-ea47fe958258")
+		)
+		(pin "B7"
+			(uuid "371869b4-4cbb-4490-952d-8e4362245a89")
+		)
+		(pin "B6"
+			(uuid "d4fcffe5-df51-4207-95d1-829d969b49e5")
+		)
+		(pin "B5"
+			(uuid "ded927eb-9740-41bb-a843-448ec8a0c2d5")
+		)
+		(pin "B4"
+			(uuid "c7a4d354-7122-4e1d-8f9f-3b77669cf84b")
+		)
+		(pin "B3"
+			(uuid "52ca0fc3-a404-47ba-9b5d-85cf6b02e494")
+		)
+		(pin "B2"
+			(uuid "d46c75d4-952d-419d-a3dc-83314da525af")
+		)
+		(pin "B1"
+			(uuid "f20edc2c-6e35-4c6f-b884-8cbcca786e9a")
+		)
+		(pin "SH"
+			(uuid "4bdbd65a-03d5-4aab-b32d-1f7e2a7c9ee0")
+		)
+		(instances
+			(project "nordic"
+				(path "/63488644-d6e9-49fc-954f-f73c8fccce81/a885304a-d806-4539-987a-a748f07de48f"
+					(reference "JUSB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
