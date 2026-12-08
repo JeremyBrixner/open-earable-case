@@ -16,7 +16,7 @@ StreamSubscription? subscription = sensor.sensorStream.listen((value) {
 });
 ```
 
-> 🔄 Make sure the sensor is properly configured and active before subscribing to the stream. You can learn more about configuring sensors in the [Configuring Sensors](doc/SENSOR_CONFIG.md) documentation.
+> 🔄 Make sure the sensor is properly configured and active before subscribing to the stream. You can learn more about configuring sensors in the [Configuring Sensors](SENSOR_CONFIG.md) documentation.
 
 ---
 
