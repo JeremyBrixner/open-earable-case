@@ -2,6 +2,10 @@
 
 Ein selbst entwickeltes Ladecase für OpenEarable-2-Kopfhörer mit automatischer Ladeversorgung, Akkuüberwachung, integrierter Sensorik und Bluetooth-Anbindung an die angepasste OpenWearables-App.
 
+<p align="center">
+  <img src="docs/images/case-loaded.jpg" alt="Geöffnetes Ladecase mit zwei eingesetzten OpenEarables 2.0" width="480">
+</p>
+
 Dieses Repository enthält die Elektronik- und Gehäusedateien, Firmware, App-Anpassungen sowie die Anleitungen zum Nachbauen und Einrichten des Cases.
 
 Das Case ist ein Entwicklungsprototyp. Der Nachbau erfordert Erfahrung mit Elektronik, Löten und der Programmierung von Mikrocontrollern. Die [Sicherheitshinweise](docs/SAFETY.md) sind vor Aufbau und Inbetriebnahme zu beachten.
