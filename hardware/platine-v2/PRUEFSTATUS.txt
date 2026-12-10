@@ -1,0 +1,127 @@
+PLATINE V2 ROUTING UND PLATZIERUNG
+Stand: 10. Dezember 2026. Routing bereinigt, keine Fertigungsfreigabe.
+
+1. ERGEBNIS DER ABSCHLIESSENDEN KICAD PRÜFUNG
+
+Geprüft wurde das nordic-Projekt dieses Pakets mit seinen lokalen
+Bibliotheken, den ursprünglichen Projektregeln und neu gefüllten Zonen.
+0 offene Verbindungen; 0 gemeldete offene Leitungsenden oder lose Vias.
+Keine gemeldeten Kurzschluss-, Kupferabstands-, Bohrabstands-,
+Leiterbreiten- oder Via-Abmessungsfehler.
+15 verbleibende DRC-Befunde: 4 mechanische Stecker-Courtyardfehler,
+7 Bestückungsdruckwarnungen und 4 Footprint-Bibliotheksabweichungen.
+Regeln und Befunde wurden nicht zum Erreichen dieses Ergebnisses
+abgeschwächt oder ausgeblendet.
+
+120 Bauteile und alle Schaltplan-Padnetze sind unverändert erhalten.
+Sechs Kupferlagen, 20 x 44,85 mm PCB. Nominaler Gesamtumriss einschließlich
+Module 52,9 mm; darin ist keine Reserve für Bauteil-/Fertigungstoleranzen.
+LED D1: F.Cu, 101,525 / 118,5 mm, 180 Grad, gesperrt.
+Earable links: F.Cu, 110 / 112,43 mm, 0 Grad, gesperrt.
+Earable rechts: F.Cu, 110 / 124,57 mm, 180 Grad, gesperrt.
+Der BMI270 behält seine vorherige Position. BME280 ist entfernt.
+
+2. KORRIGIERTE ANORDNUNG UND MASSEFÜHRUNG
+
+U8 SN74AXC4T774PWR: C32 und C33 liegen jetzt lokal beim Trennchip.
+Pad-Luftlinie zum jeweiligen Versorgungspin: C32 ca. 1,37 mm,
+C33 ca. 3,05 mm statt zuvor ca. 5,9 bzw. 24,7 mm.
+Diese Werte sind XY-Abstände, keine vollständigen Stromschleifenlängen.
+TI empfiehlt möglichst nahe Abblockung; reale Rückstromwege und
+Versorgungsqualität sind am Prototyp zu prüfen. C33 ist jetzt die lokale
+U8-Abblockung und kein direkt am CYBT platzierter Kondensator.
+https://www.ti.com/lit/ds/symlink/sn74axc4t774.pdf (Abschnitt 8.4.1)
+
+U3 nPM1300: C4 und C16 sind auf B.Cu enger an PVDD angeordnet.
+Pad-Luftlinien ca. 1,70 bzw. 2,53 mm statt ca. 4,6 bzw. 6,9 mm.
+C19 liegt auf F.Cu bei 118,26 / 129,12 mm, 180 Grad. Sein GND-Anschluss
+ist mit einer zusätzlichen Durchkontaktierung direkt zum nPM-Massepad
+verbunden. Die fünf ursprünglichen Thermalvias und die volle
+Kupferanbindung des nPM-Massepads bleiben erhalten.
+C22 liegt auf B.Cu bei 119,3 / 125,0 mm, 90 Grad; Pad-Luftlinie zu
+VBUSOUT ca. 2,89 mm. Der Anschluss nutzt eine 3,10 mm lange örtliche
+In1-Brücke mit 0,10 mm Breite. Diese ist ein Kondensatorabzweig, kein
+Ersatz für den stromführenden VBUSOUT-Hauptpfad. Die frühere 4,84-mm-
+Brücke am alten C22-Platz wurde vollständig entfernt.
+
+Die unmittelbar benachbarte Referenzlage unter dem rückseitigen nPM ist
+In4. Ihr geschützter nPM-/Buck-Bereich wurde nicht für Signalrouting
+freigegeben. Für den C22-Anschluss weichen AUDIO_XRES und CYBT_DOUT
+örtlich außerhalb dieses Bereichs aus. In1 und In4 sind GND-Flächen mit
+örtlichen Signalausnahmen, keine ausnahmslos ununterbrochenen Ebenen.
+
+Stichproben alle höchstens 0,05 mm entlang der drei B.Cu-Schaltpfade
+sowie an fünf Positionen quer über ihre Leiterbahnbreite:
+SW2: 670 Punkte, 0 ohne darunterliegende In4-Masse.
+AUDIO_SW1: 490 Punkte, 0 ohne darunterliegende In4-Masse.
+TPS61023 SW: 235 Punkte, 0 ohne darunterliegende In4-Masse.
+Die gefüllten In1-/In4-Massebereiche besitzen durchgehende Massekontakte;
+der geometrische Anbindungscheck fand keinen Bereich ohne solchen Kontakt.
+Diese Stichproben sind keine vollständige Rückstrom-, EMV- oder
+thermische Qualifikation.
+
+Leiterbahn-Mittellinienlängen der Schaltknoten:
+SW2 ca. 6,60 mm; AUDIO_SW1 ca. 4,79 mm; TPS61023 SW ca. 2,20 mm.
+SW2 überschreitet das zuvor verwendete lokale 5-mm-Prüfziel. Dieses Ziel
+ist keine veröffentlichte absolute Nordic-Grenze. Schleifenfläche,
+Entkopplung, Kupferdicke und Temperatur bleiben gemeinsam zu beurteilen.
+Quellen zu kurzen Stromschleifen, Eingangsabblockung und Masseführung:
+https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/routing_comp_placement.html
+https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/current_loops.html
+https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/buck_input_capacitor.html
+https://docs.nordicsemi.com/r/bundle/nwp_050/page/wp/nwp_050/pcb_stackup.html
+
+MDBT53-1M: Der No-Ground-Bereich nach Raytac RF Layout 241021 umfasst
+jetzt alle Kupferlagen über der nominellen Antennenüberlappung mit der
+Hostplatine. Stichproben in diesem Band fanden kein In1-/In4-GND-Kupfer.
+Antennen der beiden Module, Gehäuse, Akku und Magnete müssen dennoch im
+vollständigen Aufbau hinsichtlich HF und Positionstoleranzen geprüft werden.
+Raytac: "53 recommendended RF layout-F-241021.pdf", Blatt 1.
+https://www.raytac.com/document/
+
+3. VOR DER FERTIGUNG OFFEN
+
+Steckermechanik: Vier DRC-Fehler betreffen Bohrungen/Anker der festen
+Earable-Stecker und der rückseitigen JAE-Eingangsbuchse innerhalb des
+jeweils anderen Courtyards. Nicht durch Verkleinern der Courtyards lösen.
+Gehäuse, Ankertiefen, Positionstoleranzen und Lötstellen im 3D-Aufbau und
+mit dem Bestücker prüfen. Unveränderte Koordinaten garantieren bei einem
+neuen Steckertyp allein noch keinen identischen mechanischen Steckbezug.
+
+GCT USB4180-03-0120-C: Herstellerzeichnung empfiehlt 0,8 +/- 0,1 mm PCB;
+hier sind 1,6 mm vorgesehen, bei 1,2 mm Ankerlänge. Die Abweichung und
+das Verlöten versenkter Anker bedürfen der Bestätigung des Bestückers.
+https://www.mouser.com/catalog/specsheets/GCT_USB4180_Product_Drawing.pdf
+
+JAE DX07S024JA2R1200: Die Familie unterstützt 1,0 bis 1,6 mm PCB.
+Die gewählte Aufhebung des F.Cu-Sperrbereichs bleibt eine gesondert
+abzustimmende Zeichnungsabweichung. Die kleinen nicht durchkontaktierten
+Langlöcher sind mit dem Leiterplattenhersteller auf Fertigbarkeit zu prüfen.
+https://www.jae.com/en/releases/detail/id=91071
+
+Via-in-Pad: Mehrere Via-Bohrungen liegen in Bauteil-Lötpads, unter anderem
+am nPM. Gefüllte und kupferüberkappte Vias (POFV) sind erforderlich und
+müssen ausdrücklich als Fertigungsoption vereinbart werden. In den
+CAD-Daten gesetztes Tenting bedeutet nicht gefüllt oder kupferüberkappt.
+Den konkreten Prozess und die Lagen-/Oberflächenoption mit JLCPCB klären.
+https://jlcpcb.com/help/article/via-in-pad-pofv-guide
+
+Lagenaufbau und Strom: Den konkreten 6-Lagen-Stackup, Kupferdicken,
+0,10-mm-Leiterbahnen, Via-Fertigung und zulässige Temperaturerhöhung
+bestätigen. Der DRC-Mindestbreitentest ist keine Stromtragfähigkeitsprüfung.
+Kurze schmale Anschlussstücke und der tatsächliche Verlauf der
+Lade-/Lastströme müssen dabei getrennt betrachtet werden.
+
+Bestückungsdruck und Bibliotheken: Die sieben Druckwarnungen und vier
+Bibliotheksabweichungen sind vor der Gerber-/Bestückungsfreigabe zu prüfen.
+Sie sind weiterhin sichtbar und nicht unterdrückt.
+
+4. FREIGABEGRENZE
+
+Routing-Konnektivität ist nicht gleich elektrische oder mechanische
+Serienfreigabe. Erforderlich bleiben die genannten Fertigungsabsprachen
+und ein Prototypentest mit realer Last, 400-mA-Case-Ladung, Temperatur,
+Versorgungsstabilität und HF. Firmware und deren Power-/Reset-Sequenzen
+wurden in diesem Arbeitsschritt nicht verändert oder neu qualifiziert.
+Dieses lokale Paket enthält keine Bestell-Gerber und wurde nicht
+automatisch auf GitHub hochgeladen.
